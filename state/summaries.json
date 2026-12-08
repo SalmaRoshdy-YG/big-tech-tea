@@ -699,6 +699,16 @@
   "problem": "Language models typically construct attention values from contextual hidden states, even when some of their content may be reusable across contexts. We investigate whether token-indexed memory can replace the dedicated value projection when complemented by contextual information.",
   "results": "At inference, normalization can be folded into the memory tables, reducing value construction to lookup\u2026 The memory supplies token-specific representations, while the keys preserve context dependence."
  },
+ "01898dd0e3bbb978": {
+  "approach": "Both choices inherit the bidirectional dependency structure of an encoder, while the AR backbone decodes under a fixed causal order.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [],
+  "overview": "",
+  "prior_work": "Existing methods typically prepend discrete VQ tokens or visual foundation model (VFM) features as conditioning prefixes.",
+  "problem": "Autoregressive (AR) models have shown strong scalability and promise for unified multimodal generation, yet extending them to image editing remains challenging.",
+  "results": "Through a controlled comparison under the same token budget, we find that causally\u2026 Whether the prefix would also benefit from a causal dependency has rarely been tested directly."
+ },
  "018b974838bd06c2": {
   "approach": "We introduce the conditional expected local radius (CELR) and develop a new conformal prediction method for non-Euclidean responses in general metric spaces.",
   "mode": "heuristic",
@@ -1316,6 +1326,16 @@
   "prior_work": "",
   "problem": "Preference optimization can learn spurious correlations, and augmenting the preference data with ties (equally preferred responses) can reduce spurious reliance. ties differ in their corrective effect, making their selection for augmentation important.",
   "results": "For log-linear policies, we derive each tie's influence on spurious reliance and show that taking the largest predicted reductions is first-order optimal among subsets of equal size."
+ },
+ "02af558a27ea6391": {
+  "approach": "Instead, we consider a longer clip as a whole and ask when an anomaly occurs within it.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [],
+  "overview": "",
+  "prior_work": "Existing approaches commonly use vision-language models (VLMs) to assess whether individual temporal windows contain anomalies.",
+  "problem": "Training-free video anomaly detection uses pretrained models to locate abnormal events without task-specific training.",
+  "results": "Since multiple interval answers may describe the same event with different boundaries, we introduce Framewise Answer Marginalization for Video Anomaly Detection (FAM-VAD), which combines the VLM's support for these answers into framewise anomaly scores."
  },
  "02ba17f2c6949b4e": {
   "approach": "To address this gap, we introduce DeliverBench, which tests whether agents can carry a project from brief to final delivery.",
@@ -2443,6 +2463,18 @@
   "problem": "Position-independent KV cache reuse aims to reduce latency in retrieval-augmented generation by reusing chunk-level KV caches across prompts.",
   "results": "We show that current evaluations of KV cache reuse techniques rely on measurements that fail to faithfully capture the loss of accuracy attributable to reuse, often artificially inflating the reported effectiveness."
  },
+ "047e481eb3e0edb6": {
+  "approach": "We propose Fortuna, an efficient ITS framework that addresses both problems.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Inference-time scaling (ITS) improves text-to-image (T2I) diffusion models by generating several candidates from different noise seeds and selecting the one that best matches the prompt. ITS is expensive because each candidate must be fully denoised and decoded by the VAE before it can be scored.",
+  "results": "ITS is also limited by its verifier, common verifiers do not reliably score complex compositional prompts, which are the prompts where ITS is needed most. Fortuna estimates the clean latent at an early denoising\u2026"
+ },
  "0480c6ff7f8b5691": {
   "approach": "To address this, we propose a new task, Generalized Reasoning Video Segmentation (GRVS), where the target set depends on query-relevant events accumulated over the observed video history.",
   "mode": "heuristic",
@@ -2545,6 +2577,18 @@
   "overview": "",
   "prior_work": "While promising, the existing approaches suffer from\u2026",
   "problem": "Neuron- and path-level interventions offer the finest-grained route to defending large language models (LLMs) against jailbreak attacks, yet existing methods fall short of this promise, i.e., they often compromise model utility significantly. one line of work suppresses toxic neurons to erase harmful semantics, but since such semantics are distributed across the network, blocking every pathway forces a large intervention footprint.",
+  "results": ""
+ },
+ "04aad56fc612c45d": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "An imperceptible textual adversarial attack should mislead a model without changing what a reader sees, yet existing attacks either alter what is written, as homoglyphs do, or inject characters foreign to the script. Neither is necessary when a script admits more than one coded character set (CCS).",
+  "prior_work": "",
+  "problem": "",
   "results": ""
  },
  "04abf909ca219e2a": {
@@ -3075,6 +3119,18 @@
    "one-line feed summary; open the page for detail"
   ],
   "overview": "Generative AI",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
+ "05850ac6b1a8845f": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Many prior-related solutions to blind image deblurring rely on their estimated blur priors to precisely eliminate image blur. However, these methods tend to oversimplify the problem by ignoring spatial variability and the diversity of blur kernels, leading to significant performance drops in real-world scenarios.",
   "prior_work": "",
   "problem": "",
   "results": ""
@@ -4911,6 +4967,18 @@
   "problem": "",
   "results": ""
  },
+ "0920130233c1375b": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Event cameras capture fast robot contact at microsecond speed without the motion blur of frame cameras. Yet event counts depend just as much on camera sensitivity as on object speed: changing room light, surface glare, or the camera contrast threshold C turns the exact same robot push into either a faint outline or a dense cloud of events.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "0925ac20d8a7f27f": {
   "approach": "In this work, we first discover that an\u2026",
   "mode": "heuristic",
@@ -4941,6 +5009,18 @@
   "overview": "",
   "prior_work": "Many existing methods rely on continued optimization, using regularization, replay, or parameter expansion to prevent new updates from overwriting previously learned knowledge.",
   "problem": "Continual learning requires models to adapt to new domains and new classes while retaining prior knowledge.",
+  "results": ""
+ },
+ "0933cc19d5f48c75": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "This expository paper asks what would follow if Theorem~1.1 of the December 4, 2026 OpenAI preprint \\emph{Exotic four-spheres detected by Khovanov homology} is correct. As of December 6, 2026, I am unaware of a published independent verification of that theorem.",
+  "prior_work": "",
+  "problem": "",
   "results": ""
  },
  "093419b991a5abbe": {
@@ -8313,6 +8393,18 @@
   "problem": "",
   "results": ""
  },
+ "0ed65cc772bda95d": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Deep research agents are multi-agent systems that search, read, and write long, citation-grounded reports. One task becomes hundreds of LLM calls, and the bottleneck is inference, not retrieval: the calls take about 78% of end-to-end wall-clock under live web search, a share that depends on the accelerator.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "0edb2c06d1f9a015": {
   "approach": "",
   "mode": "heuristic",
@@ -9187,6 +9279,18 @@
   "problem": "A popular ideation recipe treats an embedding map of existing work as a guide: pick points far from everything and decode them into ideas.",
   "results": "I test four ways such distances could guide ideation against what appeared later. (1) Far random directions are not text: no later item reaches a raw cosine above about 0.10 with one (after centring or whitening, 22 of 24 cells stay out of reach), and an LLM decoder shown a target's neighbours, with score-only feedback, writes those neighbours in all six target sets."
  },
+ "10876c99aedd267a": {
+  "approach": "This paper studies self-supervised representations learned from foveated visual inputs, where high resolution is restricted to the center of each view.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Standard self-supervised visual encoders produce global feature vectors that are rich in semantics but largely devoid of spatial content: shifted views of the same scene are trained to yield near-identical representations, erasing the very information needed to recover their relative position.",
+  "results": "We show that combining a forward model, predicting the representation of a target view from the current view and a motor command, with an inverse\u2026"
+ },
  "108add93f3c0cc64": {
   "approach": "",
   "mode": "heuristic",
@@ -9437,6 +9541,18 @@
   "overview": "The dynamics of generative models exhibit two apparently distinct temporal windows: a speciation window, in which a sample commits to a semantic class, and a nonlocality window, in which local context windows become insufficient for generation. Motivated by evidence of their near-concurrence in a variety of frontier models, we investigate their relationship through the spatial distribution of semantic information.",
   "prior_work": "",
   "problem": "",
+  "results": ""
+ },
+ "10f05b6faf801e76": {
+  "approach": "We present a systematic privacy audit of TabFM embeddings: given an embedding and varying amounts of side information, how accurately can sensitive attributes be recovered? We introduce Cascade Probing, a sequential probing method that measures\u2026",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Tabular Foundation Models (TabFMs) produce context-aware embeddings that are increasingly stored, shared, and reused for retrieval, clustering, and cross-institutional data exchange. These embeddings are often treated as privacy-preserving substitutes for raw tabular records, yet their attribute-level information content remains poorly understood.",
   "results": ""
  },
  "110a0ea12a11fb9f": {
@@ -11317,6 +11433,18 @@
   "problem": "",
   "results": ""
  },
+ "14d8f936faff2ac5": {
+  "approach": "We introduce ReAgent, an agentic framework that generates synthetic training data through a self-improving feedback loop. From as few as 50 labeled target-domain images, our approach generates a growing set of annotated visual examples tailored to improve the performance of a student model on a specific vision task.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "14ed3446f747d50a": {
   "approach": "We propose CocoRNA, a cooperative multi-agent reinforcement learning framework for RNA inverse design. CocoRNA simplifies the design task by decomposing it into smaller sub-problems, each solved collaboratively by multiple agents.",
   "mode": "heuristic",
@@ -12777,6 +12905,18 @@
   "problem": "",
   "results": ""
  },
+ "17b3ecbf5cd73341": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Reliable UAV vision-language systems must ground small objects, obey machine-checkable output grammars, and run within on-board compute limits. We present UAVLM, a rule-augmented dataset and edge-deployable model family that harmonizes VisDrone, UAVDT, and UA-DETRAC into 189K conversations and 1.1M QA turns across six grounded tasks.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "17b48d8f5a378aad": {
   "approach": "",
   "mode": "heuristic",
@@ -12924,6 +13064,16 @@
   "prior_work": "",
   "problem": "Amid the rapid advancement of physical-world intelligence, cloud-edge collaborative large language models (LLMs) have emerged as a promising roadmap for practical LLM deployment. existing cloud-edge paradigms struggle to balance global consensus with local personalization, which fails to satisfy the need for a unified knowledge foundation on the cloud and domain-specific adaptation at the edge.",
   "results": ""
+ },
+ "17fbaa8e3c1eed47": {
+  "approach": "In this work, we propose SAKI, a zero-reference scene-adaptive auto-tuning framework.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [],
+  "overview": "",
+  "prior_work": "Yet many existing methods learn from domain-specific target images, limiting their generalization across domains.",
+  "problem": "Image signal processing (ISP) and photo retouching operate on images from diverse cameras and photo collections, making generalization across these domains an important requirement.",
+  "results": "By formulating expert adjustment as a per-image optimization problem, SAKI bridges perceptual quality priors with interpretable renderer parameters. This design enables cross-domain tuning via gradient ascent,\u2026"
  },
  "17fcce5632edc484": {
   "approach": "",
@@ -13199,6 +13349,18 @@
    "short feed blurb, not a structured abstract"
   ],
   "overview": "Knowledge that a language model appears to forget during finetuning often remains stored and can be recovered, a phenomenon called spurious forgetting. Finetuning on new facts can even produce forgetting that undoes itself: recall of the old facts collapses, recovers as training continues on new facts alone, and only then erodes for good.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
+ "187f1b1384946b21": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Independently trained vision, 3D, event, and handcrafted encoders often capture compatible semantics of the same physical world, yet aligning their frozen descriptors via one global metric-preserving map routinely fails. We show that across curved manifolds, post-hoc metric alignment is generally local under two obstructions.",
   "prior_work": "",
   "problem": "",
   "results": ""
@@ -13500,6 +13662,18 @@
   "prior_work": "",
   "problem": "Existing methods for 4D hand-object reconstruction often rely on costly per-sequence optimization, while generative approaches typically synthesize interactions from random noise, which can lead to unstable interaction prediction.",
   "results": "Concretely, we learn a conditional flow matching model that transports foundation-model-derived hand-object states toward an interaction manifold, allowing the model to correct errors in translation,\u2026"
+ },
+ "18dc72d805db62aa": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "CAD drawing interpretation supports design automation and robotic construction. Dataset-specific categories limit existing models' recognition coverage and flexibility across engineering tasks.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
  },
  "18e77eca43c14e68": {
   "approach": "We introduce ReSTI, a source-backed revision that reconstructs every recoverable answer under an explicit target, time, coordinate system, physical quantity, and unit.",
@@ -14400,6 +14574,18 @@
   "prior_work": "",
   "problem": "Reliable evaluation of image forgery localization (IFL) requires assessing models under diverse distribution changes, yet existing benchmarks often cover limited manipulation conditions or entangle multiple factors in cross-dataset evaluation. Consequently, aggregate performance provides an incomplete view of localization generalization.",
   "results": "We introduce GIFTBench, a multi-axis benchmark of 115,013 manipulated images with pixel-level annotations spanning manipulation source, semantic target, editing operation, and composition complexity. GIFTBench supports axis-specific transfer analysis and\u2026"
+ },
+ "1af1b613e5158ec7": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Large language models (LLMs) are increasingly used for psychological text analysis and as conversational agents in mental health settings. While LLM-powered agents have recently been deployed as automated interviewers in survey, clinical, and forensic settings, their use for capturing phenomenological reports in controlled experiments remains underexplored.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
  },
  "1afbb109f7cb7c57": {
   "approach": "",
@@ -16413,6 +16599,16 @@
   "problem": "",
   "results": ""
  },
+ "1f13cad7c7c83fe9": {
+  "approach": "We introduce Lab-Games, 6 CPU-only environments with partial rulebooks.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [],
+  "overview": "",
+  "prior_work": "Conventional coding benchmarks provide complete specifications, whereas real-world ML research benchmarks mix discovery with prior knowledge and rarely have ground truth for underlying mechanisms.",
+  "problem": "Coding agents excel when rules are fully specified, yet scientific and engineering work often requires experimental discovery: probing unfamiliar systems under a budget to uncover hidden mechanisms.",
+  "results": "Under a fixed budget, coding agents write code to probe hidden mechanisms and solve each task for a test score, while the\u2026"
+ },
  "1f16bc63cee6a6a3": {
   "approach": "",
   "mode": "heuristic",
@@ -17235,6 +17431,18 @@
   "problem": "",
   "results": ""
  },
+ "20b1159326ef1e88": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Rare words carry more context than frequent ones, but how much more, and how language models use it, has not been measured cleanly. Using bias-free collision estimators calibrated to read zero on shuffled text, we find a model-free Zipf law of context: a word's topical specificity grows as a power of its frequency rank, roughly r^0.25, across four English corpora and German Wikipedia (exponent 0.22 vs. 0.23), while next-word predictability stays flat.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "20b402ad20034b34": {
   "approach": "To address this gap, we present EigenCL, a physiology-guided contrastive learning framework that stages crop stress from Sentinel-2 NDRE trajectories, with the goal of providing interpretable and transferable stress diagnostics for decision support systems (DSS).",
   "mode": "heuristic",
@@ -17258,6 +17466,16 @@
   "prior_work": "",
   "problem": "",
   "results": ""
+ },
+ "20c65377ad84dad8": {
+  "approach": "We describe the game and our implementation.",
+  "mode": "heuristic",
+  "next_steps": "The MERLIN environment and training code are available at https://github.com/FelixRydell/MERLIN",
+  "notes": [],
+  "overview": "",
+  "prior_work": "we train two baseline reinforcement learning agents using a PPO method and an Ataraxos-inspired method.",
+  "problem": "In this initial report, we introduce MERLIN, a reinforcement learning benchmark based on an adversarial, asymmetric, imperfect-information Anti-Submarine Warfare (ASW) wargame created by the British military.",
+  "results": "We present and discuss the baseline results."
  },
  "20c9b8c99a91069f": {
   "approach": "This paper presents an opinionated set of ten desiderata intended to inform the design and evaluation of reinforcement-learning agents that learn continually throughout a continuing lifetime. We use these desiderata to examine a representative selection of existing approaches.",
@@ -18469,6 +18687,16 @@
   "problem": "An available source can degrade a multimodal generator rather than help it, yet prior work mostly treats reliability via soft weighting or input scoring rather than a counterfactual question: does physically deleting that source improve the synthesized target?",
   "results": "Combining unary statistics with target-space relational disagreement, QCSI scores every nonempty\u2026"
  },
+ "22f7275aa9327310": {
+  "approach": "We introduce DuoRAE, which supplements frozen DINOv3 features with features from a frozen MAE encoder pretrained to reconstruct masked pixels.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [],
+  "overview": "",
+  "prior_work": "Most prior methods draw these details from intermediate layers of the same encoder, whose pretraining objective does not involve pixel reconstruction.",
+  "problem": "Representation autoencoders (RAEs) train generators in the feature space of frozen pretrained encoders, but semantic features may not retain the fine-grained details needed for faithful reconstruction.",
+  "results": "To address the generation degradation caused by directly fusing MAE features, Residual-Capped Fusion\u2026"
+ },
  "2300b6a500c87a32": {
   "approach": "In this paper, we introduce MUGEN and Wan360 to address these limitations.",
   "mode": "heuristic",
@@ -18610,6 +18838,18 @@
   "prior_work": "",
   "problem": "",
   "results": ""
+ },
+ "232fe403d823e7db": {
+  "approach": "In separate device and maze experiments, we reword questions after the models have observed each world and their states are frozen.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Can models use what they learned earlier when a task is described in new words? We test this by changing a single connection in a device and rewording descriptions of both versions.",
+  "results": "Across 160 held-out rewiring pairs, the six frozen models trained with faded reasoning traces scored 100% in familiar wording and averaged 1.68% across eight rewording families, with a pair counted as correct only when both device outputs were correct. In the late-query tests, giving\u2026"
  },
  "233627fd273d8da2": {
   "approach": "",
@@ -19103,6 +19343,18 @@
   "overview": "Adverse drug reactions (ADRs) are a major, largely preventable source of patient harm. In high-income settings, electronic health records store a patient's allergy history and warn prescribers when a contraindicated drug is ordered; in rural Bangladeshi public hospitals no such record exists for outgoing patients, a single physician may see on the order of one patient per minute, and a patient's history of severe reactions does not survive between visits.",
   "prior_work": "",
   "problem": "",
+  "results": ""
+ },
+ "2469799f5d3e9f3f": {
+  "approach": "To address this, we propose a framework that transfers pretrained IQA knowledge into diffusion sampling through intermediate attention.\u2026",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Text-to-image diffusion models have achieved remarkable progress, yet controlling the perceptual quality of generated images remains challenging. Pretrained image quality assessment (IQA) models offer a natural source of perceptual guidance, but incorporating them into diffusion optimization typically requires either retraining the generator or repeatedly decoding intermediate latents, resulting in higher computational costs and unreliable quality guidance.",
   "results": ""
  },
  "2475d2f4ad8dc843": {
@@ -27517,6 +27769,18 @@
   "problem": "",
   "results": ""
  },
+ "3560347f2f16cd6d": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Outcome-based reinforcement learning with group-relative advantages is a common approach to improving reasoning in vision-language models. In GRPO with binary correctness rewards, only mixed groups containing both correct and incorrect responses provide a relative correctness signal.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "3563c3525322671b": {
   "approach": "",
   "mode": "heuristic",
@@ -28602,6 +28866,18 @@
   "prior_work": "Prior work typically defines no-thinking through proxies such as a disabled thinking mode or the absence of long traces.",
   "problem": "Large Language Models (LLMs) increasingly ship with explicit \"thinking modes\", yet their counterpart, \"no-thinking\", has received far less attention. We study LLMs' no-thinking behavior along two axes. a.",
   "results": "These proxies are unreliable: disabled thinking modes may still emit reasoning, while long traces may contain filler rather than genuine inference. We instead normalize each response into a pre-answer trace and final answer, and evaluate it at\u2026"
+ },
+ "3765e804fd00f643": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Does fine-tuning a small language model on shortened reasoning beat simply prompting the released model to be brief? We fine-tuned Phi-4-mini-reasoning, Qwen3.5-2B and SmolLM3-3B on 6,000 examples with either their original reasoning or a compressed rewrite, and compared them with the untouched models on 4,462 held-out questions under a plan recorded in advance.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
  },
  "376bafc2b7ed891a": {
   "approach": "",
@@ -31455,6 +31731,18 @@
   "problem": "Discrete diffusion language models can generate multiple tokens in parallel, but reducing the number of denoising steps can lead to inconsistent predictions. Standard cross-entropy training fits conditional token marginals, whereas parallel generation requires consistent joint predictions.",
   "results": "Our analysis characterizes how the objective and factorization jointly determine the fitted distribution.\u2026"
  },
+ "3cb94e38e1ce00de": {
+  "approach": "This method facilitates the transmission of region-of-interest-first (ROI-first) packet-progressive streams using a frozen image codec, without the need for retraining.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Bitstreams produced by learned image codecs are fragile when transmitted over lossy narrowband communication links, as packet losses may disrupt the autoregressive entropy decoding process. To address this challenge, we propose a method named Packet-Aligned Semantic Grouping (PASG).",
+  "results": "We first organize the latent symbols of the frozen codec into independently entropy-coded packet groups according to their saliency."
+ },
  "3cbb56cf73c11e5f": {
   "approach": "",
   "mode": "heuristic",
@@ -31538,6 +31826,18 @@
   "prior_work": "",
   "problem": "Grading student responses is costly and time-consuming. they are subject to well-known limitations, such as\u2026",
   "results": "Various methods have been employed to develop automated essay scoring (AES) systems to reduce these costs and address bias-related issues. large language models (LLMs) offer the potential to streamline the development of AES systems."
+ },
+ "3cd7774bbcc370ad": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Unmanned Aerial Vehicles (UAVs) increasingly depend on advanced autonomy, which requires robust perception and reasoning about their environment. Vision-Language Models (VLMs) provide strong open-vocabulary visual reasoning, but their computational demands limit deployment on resource-constrained UAV systems.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
  },
  "3cdcf252e28b3938": {
   "approach": "",
@@ -32799,6 +33099,18 @@
   "problem": "",
   "results": ""
  },
+ "3f62ba24d4788c4e": {
+  "approach": "We present an empirical study of late-stage prompt optimization, asking whether a lightweight, offline-trained model can extract additional gains from an already-strong prompt cheaply enough to be practical.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "A recurring situation in production NLP is a prompt that is already strong, written by domain experts and hardened through search-based optimizers until further manual effort stops paying off.",
+  "results": "We study this on two public benchmarks (GSM8K, IFBench), using public data, task-standard metrics, and a specified train/validation/test protocol, and validate it on a proprietary legal\u2026"
+ },
  "3f66c1080c32ed5b": {
   "approach": "We present FFGaussType, which converts extruded glyph and SVG outlines into Gaussian assets in a single forward pass.",
   "mode": "heuristic",
@@ -33331,6 +33643,18 @@
    "short feed blurb, not a structured abstract"
   ],
   "overview": "In Gemma-3-270M we replaced one MLP input of a recipient prompt with that of its donor and measured the change in a pronoun logit margin. A public sparse transcoder predicted that change with relative RMS error 0.101.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
+ "40ad0c9e0c616377": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Revising a model's own output without external feedback on its errors is generally ineffective (Huang et al., 2024), yet in document-level translation rewriting a sentence-level draft outperforms direct translation. Whether this comes from the extra decoding pass or from the context the rewrite is given cannot be told from a comparison at a single context size.",
   "prior_work": "",
   "problem": "",
   "results": ""
@@ -36509,6 +36833,18 @@
   "problem": "We analyze the learned input-output behavior of GLU-based neurons in large language models (LLMs).",
   "results": "This allows us to gain a number of novel insights."
  },
+ "46df37238c55e50f": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Co-speech 3D gesture generators now animate characters in film, games, and virtual agents. they rarely produce meaningful gestures that show what the speech means.",
+  "results": "current benchmarks measure only rhythm and realism, and none evaluate whether a gesture shows a word's meaning. People gesture for the same word in many forms, and some show it more clearly than others."
+ },
  "46ea9b1915e15607": {
   "approach": "We introduce OrionMoE-Small, a compact tabular foundation model that combines distribution-aware representations with dataset-conditioned sparse mixture-of-experts computation.",
   "mode": "heuristic",
@@ -36839,6 +37175,18 @@
    "short feed blurb, not a structured abstract"
   ],
   "overview": "ufakzeka-karar is an open Turkish decision model with 182,494,466 parameters. Given a Turkish text and questions of a fixed answer type (a choice, a level on an ordered scale, or yes or no), it returns a temperature-scaled probability for every option and an expected error that serves as a \"not sure\" signal, without generating text and in one CPU forward pass for up to ten options.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
+ "47947c6730db20e3": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Molecular glue degraders eliminate disease-driving proteins by inducing E3 ligase-target contacts, increasingly through non-canonical surfaces lacking recognizable degron motifs. Characterizing such interfaces still depends on solving an experimental ternary structure, and all-atom co-folding has proved unreliable on molecular glues.",
   "prior_work": "",
   "problem": "",
   "results": ""
@@ -37353,6 +37701,18 @@
   "problem": "Reinforcement learning (RL) based on PPO-style clipping has become an effective approach to improving the reasoning capabilities of large language models (LLMs). standard token-level clipping measures policy change only through the conditional probability of the current token, while the prefix conditioning context is itself generated by the policy.",
   "results": ""
  },
+ "48ad2664ce6b8500": {
+  "approach": "Here we present PathMarker, a promptable pathology foundation model pretrained on 3.86 million image--concept pairs by aligning image regions with hierarchical pathology concepts in hyperbolic space.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Histopathology images capture tissue architecture and cellular organization that reflect tumor biology and clinical outcomes, yet quantifying these patterns at scale remains challenging.",
+  "results": "Across 46 datasets, PathMarker outperformed the strongest foundation model baselines by 7.0 and 6.3 percentage points (pp) in mean Dice for tissue and cellular structures, respectively."
+ },
  "48ad5588b4bbc270": {
   "approach": "",
   "mode": "heuristic",
@@ -37516,6 +37876,18 @@
   "prior_work": "",
   "problem": "",
   "results": ""
+ },
+ "490b61f3e225a9de": {
+  "approach": "We introduce Omni2Vec, the first fully open framework for transforming Omni LLMs into unified embedding models for any-to-any multimodal retrieval.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Recent advances in omni-modal large language models (Omni LLMs) offer unprecedented opportunities for learning unified representations across text, images, videos, and audio. how to effectively transfer their capabilities into general-purpose embedding models remains underexplored.",
+  "results": "Our training recipe combines balanced data exposure, source-homogeneous batching, and multi-positive contrastive learning to accommodate heterogeneous\u2026"
  },
  "4912fe9a3e50e573": {
   "approach": "",
@@ -39145,6 +39517,18 @@
   "problem": "",
   "results": ""
  },
+ "4c1dd675158ed32e": {
+  "approach": "We present ThinkLoc, a paradigm that makes localization itself an explicit part of reasoning. We term this gap Reasoning-to-Coordinate Collapse: VLMs can identify the correct target yet still predict inaccurate coordinates because localization is not explicitly modeled during reasoning.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Reasoning has become fundamental to modern Vision-Language Models (VLMs), extending visual understanding beyond direct prediction. In visual grounding, however, reasoning remains largely semantic, leaving precise localization outside the reasoning process.",
+  "results": "ThinkLoc represents localization updates as\u2026"
+ },
  "4c2af26e9f268fd8": {
   "approach": "",
   "mode": "heuristic",
@@ -39156,6 +39540,18 @@
   "prior_work": "",
   "problem": "Remote sensing change detection (RSCD) is essential for monitoring land-cover changes and urban development. most methods demand pixel-level change masks, which are costly and time-consuming to annotate.",
   "results": "Weakly supervised methods reduce this cost by using image-level change labels. Yet these labels indicate only whether a change occurs, leaving models to recover the location of the change and semantic meaning through additional and complex mechanisms."
+ },
+ "4c333a2b7da3512a": {
+  "approach": "To address this trade-off, we propose USTAG, a feed-forward framework that maps Unified Scene Tokens to Adaptive Gaussians for joint 3D reconstruction and scene understanding.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Existing feed-forward methods for joint 3D reconstruction and scene understanding face a fundamental trade-off between representation compactness and reconstruction accuracy: pixel-wise predictions produce substantial cross-view Gaussian redundancy, while a small set of global queries imposes a fixed-capacity bottleneck that limits local detail and geometric fidelity.",
+  "results": "We first construct local scene tokens and establish\u2026"
  },
  "4c37b3db296dae2e": {
   "approach": "",
@@ -40977,6 +41373,18 @@
   "problem": "",
   "results": ""
  },
+ "4f757e57877066a7": {
+  "approach": "From the chain of thought of gpt-oss-20b, we build a decision vector in its states that steers the model's response to an injection. We build the vector from a single injected text; remarkably, it also steers the model's response to other requests and formats.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "We study prompt injections in reasoning language models.",
+  "results": "On the banking suite of the AgentDojo benchmark, subtracting the vector from every token a tool returns, without knowing where the injected text is, lowers the attack success rate from 67% to 18%, and the user's task is done as often as before. The vector can change the model's\u2026"
+ },
  "4f7e36401ffbdaed": {
   "approach": "",
   "mode": "heuristic",
@@ -42495,6 +42903,18 @@
   "problem": "",
   "results": ""
  },
+ "52078477fabc08a9": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Gender bias in LLM-generated formative feedback is increasingly documented as an educational fairness concern, yet current evaluation methods often compress disparities into whole-response scores that obscure where bias occurs and what it means pedagogically. We develop a span-level approach for auditing gender-conditioned variation in LLM-generated writing feedback.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "520d4a9f58d42e86": {
   "approach": "",
   "mode": "heuristic",
@@ -43282,6 +43702,18 @@
   "prior_work": "Existing autonomous-driving datasets primarily support lane detection and scene understanding and usually lack maintenance-oriented labels for lane-marking visibility, continuity, or degradation.",
   "problem": "Reliable lane markings are important for both human drivers and automated driving systems, but their condition is still commonly assessed through manual inspection.",
   "results": "The dataset contains 63,839 road-facing frames collected across South Texas using a GPS-enabled dashcam\u2026"
+ },
+ "539c150aad2d9ad7": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Albanian speakers routinely type without the diacritic letters \u00eb and \u00e7. Most of the resulting errors can be repaired with a dictionary, but several of the most frequent words in the language exist in both forms (ne/n\u00eb, te/t\u00eb, se/s\u00eb, me/m\u00eb), so the correct spelling depends on the sentence.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
  },
  "539c7a54851a3381": {
   "approach": "",
@@ -44369,6 +44801,18 @@
   "problem": "Vision-language models (VLMs) may accept false visual premises, answering questions about a target object's color, count, location, or state even when it is absent. We call this reliability-critical behavior a target-absence grounding failure.",
   "results": "We extract target-token routing probabilities from\u2026"
  },
+ "55b70cb642a8c2f9": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Surface electromyography (sEMG) records muscle activity and supports motor intent recognition and human-computer interaction. Multimodal large language models align representations of images, speech, and other modalities with language.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "55b86da7c89c342f": {
   "approach": "In this paper, we evaluate whether Meta's Tribe V2 neural encoding model can recover neural contrasts from a visualization fMRI study.",
   "mode": "heuristic",
@@ -44932,6 +45376,18 @@
   "prior_work": "We also consider covariate shift, where the calibration and test covariates have different distributions, and derive nonasymptotic bounds for this setting.",
   "problem": "In this paper, we study nonasymptotic $L^p$ error bounds for interval length and conditional coverage in split conformalized quantile regression (CQR).",
   "results": "Our bounds rely on local regularity conditions and accuracy guarantees for the estimated quantiles. We obtain matching minimax upper and lower bounds in expectation for two constructed fixed-score\u2026"
+ },
+ "56d38a33c75da208": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "In September 2026, OpenAI announced counterexamples to the reduced Baum--Connes Conjecture without coefficients. In this survey we review this conjecture together with related ones, namely the Bost Conjecture, the Full Farrell--Jones Conjecture, he Novikov Conjecture, and the Stable Gromov--Lawson--Rosenberg Conjecture, which remain open at the time of writing.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
  },
  "56d655f0ef0018dc": {
   "approach": "",
@@ -45938,6 +46394,18 @@
   "prior_work": "",
   "problem": "Traditional approaches for automated bug detection in video games, such as manual testing, can be beneficial for the improvement of quality assurance, but they can be expensive and time-consuming. The scarce number of tools available to detect multiple perceptual bugs in the same video frame introduces detection challenges for automated bug detection tools in real-world scenarios.",
   "results": "Our proposed model, ResNet-BiLSTM, achieved an\u2026"
+ },
+ "58d992f76b6fcb34": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Visual world models support goal-image planning by predicting the consequences of candidate actions. A short predicted trajectory may cover only the initial stage of a necessary detour, so endpoint similarity can undervalue a useful route.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
  },
  "58da15e6f57203ae": {
   "approach": "",
@@ -47079,6 +47547,18 @@
   "problem": "Recent approaches to 30-day hospital readmission prediction rely on pre-trained language models applied to discharge summaries.",
   "results": "Although these methods achieve strong performance, they depend on the availability of clinical notes, incur substantial computational costs, and yield representations that lack interpretability."
  },
+ "5aeddaae5db5abab": {
+  "approach": "This paper introduces DHiDRL, a distributed hierarchical MADRL framework for safe and communication-efficient region consensus, in which each agent independently implements a two-level decision-making architecture using only local observations.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Two key challenges in multi-agent deep reinforcement learning (MADRL) are achieving consensus and ensuring safe behavior, such as collision avoidance, throughout system operation. Consensus requires repeated local information exchange among neighboring agents, which can impose substantial communication overhead and implementation cost.",
+  "results": ""
+ },
  "5af1f8d065717d9a": {
   "approach": "We introduce VoiceMem, a simple memory architecture with a parallel informational left brain, an emotional right brain, and streaming memory I/O mechanisms. We further build a complete pipeline for memory-aware SLM training, long-horizon evaluation, and decoupled deployment with interchangeable memory backends.",
   "mode": "heuristic",
@@ -47789,6 +48269,18 @@
   "problem": "Automatic generation of mathematics assessment items is a growing area in educational artificial intelligence, yet classroom deployment remains challenging. Generated questions must satisfy multiple constraints: mathematical correctness, curriculum alignment, appropriate cognitive difficulty, and educator reviewability.",
   "results": ""
  },
+ "5c8c2edcc7ee3f32": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Alzheimer's disease (AD) evolves over years before overt dementia, making longitudinal structural magnetic resonance imaging (MRI) valuable for measuring anatomical change and modeling patient trajectories. This review critically synthesizes three partly disconnected methodological traditions: morphometric quantification of atrophy, disease progression modeling, and prediction of clinical transition or future outcomes.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "5c8f3b7ba3508038": {
   "approach": "We propose spectral braids, a methodology for dynamic directed networks: each snapshot is aggregated into a\u2026",
   "mode": "heuristic",
@@ -48019,6 +48511,18 @@
   "overview": "Multimodal LLMs have made remarkable progress in perceiving the physical world, while their perceptual scope remains largely human-centric, focusing on what humans can directly see or hear. This progress raises the prospect of perception beyond human limits, such as extending hearing to sounds that are inaudible to humans.",
   "prior_work": "",
   "problem": "",
+  "results": ""
+ },
+ "5cecac8ac7f3ab60": {
+  "approach": "To bridge feed-forward reconstruction and scene-level object-to-part understanding, we propose ParS3R, a framework for multi-granularity semantic 3D reconstruction. Because geometry-oriented features provide insufficient appearance cues for distinguishing fine-grained parts, we introduce a geometry-appearance dual-stream\u2026",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Part-aware hierarchical semantic 3D reconstruction seeks to recover scene geometry together with nested semantic regions across object-to-part granularities. existing methods either require per-scene optimization or assume access to pre-existing 3D models.",
   "results": ""
  },
  "5cee56db9b24cf43": {
@@ -48573,6 +49077,18 @@
   "problem": "",
   "results": ""
  },
+ "5e1955ead4fcc352": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "The increasing accessibility of open educational resources (OER) has posed new obstacles for the efficient identification of pertinent learning materials due to the fragmented nature of digital repositories. Based on a grant-supported research project at Towson University, this article presents EduRAG, a research-driven chatbot built on Retrieval-Augmented Generation (RAG), designed to enhance access to open textbooks and educational materials.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "5e202e90a7d9de01": {
   "approach": "",
   "mode": "heuristic",
@@ -48664,6 +49180,18 @@
   "prior_work": "We give polynomial-time algorithms under both pure and approximate differential privacy.",
   "problem": "We study learning a discrete distribution under person-level differential privacy in the batched setting. Given $n$ users, each contributing $m$ i.i.d. samples from an unknown distribution $\u03bc$ over $[k]$, we seek an estimate of $\u03bc$ with total-variation error $\u03b1$.",
   "results": "Under pure $(\\varepsilon,0)$-DP, we achieve $n = \\widetilde O(k/(\u03b1^2 m)+k/(\u03b1\\sqrt{m}\\varepsilon)+k/\\varepsilon)$, the first polynomial-time pure-DP guarantee matching the information-theoretic optimum up to logarithmic factors."
+ },
+ "5e416059c8d875cd": {
+  "approach": "In this work, we generalize a framework that allows for deriving well-known Euclidean merge rules to when model weights naturally belong to a Riemannian manifold, leading to the notion of tangent space task vectors. We present two derivations of the\u2026",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Model merging combines several finetuned experts into a single set of weights, but most merging methods assume a Euclidean weight space. In Orthogonal Finetuning (OFT), adapters lie on the Riemannian manifold $\\mathrm{SO}(n)$, calling for the need of geometrically principled merging methods that give a full geometric treatment to tasks.",
+  "results": ""
  },
  "5e44748d0693cf43": {
   "approach": "We introduce XGenAct, a world action model that represents RGB observations, robot actions, metric depth, surface normals, and functional role\u2026",
@@ -49724,6 +50252,18 @@
   "prior_work": "",
   "problem": "Visual prompting (VP) has emerged as a parameter-efficient method for adapting pre-trained models to downstream tasks. existing approaches encounter a trade-off between flexibility and efficiency.",
   "results": "Although the latter can improve performance, it also significantly increases parameter usage and the potential for overfitting to specific datasets. the auxiliary networks, combined with inherent biases in\u2026"
+ },
+ "608ae7cfc377f4ee": {
+  "approach": "We introduce TradeCraft, a benchmark for evaluating LLM agents as financial decision makers under modern, general-purpose agent harnesses. Beyond realized returns, we propose CREDO (Contrastive Rubrics from Ex-post Decision Outcomes), which automatically induces process-evaluation criteria by contrasting trajectories that face identical\u2026",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "As large language models (LLMs) increasingly operate through agent harnesses that support planning, tool use, and long-horizon execution, evaluating models through static financial tasks provides an incomplete account of their decision-making capabilities.",
+  "results": ""
  },
  "608dd27a5e70d1c4": {
   "approach": "",
@@ -51553,6 +52093,18 @@
   "problem": "We examine the transfer of a pretrained SigLIP2 image encoder to seven class fire risk classification from aerial imagery.",
   "results": "On the validation partition, full adaptation reaches 63.05% accuracy and 58.94% macro F1, compared with 55.95% and 50.19% for the probe. Both runs use one training seed and select their checkpoint on the same validation partition.\u2026"
  },
+ "64433d2ae2cb0f72": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "A common reference for LLM unlearning is a model that never saw the forgotten facts. We tried to build a post-hoc method that matches such a model fact by fact: on the forgotten answer's probability, relearning speed, probe readouts, recovery under unrelated fine-tuning and logit-lens extraction.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "644cb3787c5b82fa": {
   "approach": "",
   "mode": "heuristic",
@@ -52573,6 +53125,18 @@
   "problem": "Cooperative perception improves autonomous driving by sharing complementary observations among vehicles and roadside infrastructure for 3D object detection. practical deployment is constrained by limited bandwidth and unreliable cooperation, where packet loss, transmission delay, and spatial misalignment jointly degrade the cooperative feature stream.",
   "results": "Existing methods often reduce communication cost or compensate for one degradation type, leaving coupled disturbances insufficiently addressed."
  },
+ "6665273c27fbfa3d": {
+  "approach": "We propose RoomSFX, a training-free compositional V2A system with sound event and acoustic space descriptors as the encoder-decoder interface.",
+  "mode": "heuristic",
+  "next_steps": "Compositional systems separate sources but leave generation coupled or room acoustics unmodeled.",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Most video-to-audio (V2A) systems mix sources and room acoustics into a single waveform, preventing independent edits.",
+  "results": "A vision-language model groups shots by space and provides four symbolic acoustic attributes. These are mapped to reverberation time, direct-to-reverberant ratio, and band ratio to retrieve a room impulse response (RIR) from six public RIR\u2026"
+ },
  "666a76ddc83b6d79": {
   "approach": "",
   "mode": "heuristic",
@@ -53023,6 +53587,18 @@
   "problem": "",
   "results": ""
  },
+ "674fd23964ba4087": {
+  "approach": "We introduce Visual Self-Interpretation, which uses a unified multimodal model's image generation capabilities to visualize its internal representations. Our method discovers 2.2-4.1$\\times$ more failures than directly generating questions from\u2026",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "What does a multimodal model miss when it looks at an image?",
+  "results": "We find that a model is more accurate when its self-interpretations faithfully depict question-relevant details in the input. Capitalizing on this, we exploit discrepancies between original images and their visual self-interpretations to generate questions that models frequently miss."
+ },
  "675bcbe6f891e610": {
   "approach": "",
   "mode": "heuristic",
@@ -53139,6 +53715,18 @@
   "overview": "",
   "prior_work": "",
   "problem": "Synthetic text generation offers a promising approach to alleviating data scarcity in low-resource languages. its effectiveness is inherently limited for languages that are scarcely represented, or entirely absent, in an LLM's pretraining data.",
+  "results": ""
+ },
+ "6789eedf80a1dc15": {
+  "approach": "this paper asks which deployment choices determine how a neural network fails under hardware faults, especially for embedded and edge uses. We use a methodical process to inject bit flips into the stored parameters of MobileNetV2 and ResNet-18, trained on HiRISE Mars imagery, as deployed on four platforms: an x86 CPU, an Arm CPU (Raspberry Pi 5), an NVIDIA GPU (TensorRT),\u2026",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "While we have decades of experience with making conventional computing \"fault-tolerant\", the same is not true of our growing use of AI-based applications where, by their very nature, the results are \"probabilistic\".",
   "results": ""
  },
  "679781fe00d54003": {
@@ -54337,6 +54925,18 @@
   "problem": "",
   "results": ""
  },
+ "696b0d67285dc498": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Ranking commenters puts someone first even when no name in the discussion matches the credit for the work. The Heterogeneous Dialogue Author Ranker (HDAGR) ranks local names and separately decides whether to recommend one.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "696b3caada67ad70": {
   "approach": "On BraTS-GoAT (Task 3) we train a 5-fold cross-validated nnU-Net baseline (one held-out prediction per case) and a 3-seed deep ensemble. We ask not only how well a model segments, but whether its uncertainty knows when it is wrong.",
   "mode": "heuristic",
@@ -54392,6 +54992,18 @@
   "prior_work": "These acquisitions may differ in orientation, alignment and anatomical coverage, resulting in partially overlapping image stacks. Existing learning-based super-resolution methods typically rely on single, under-constrained inputs or fixed multi-stack configurations with idealised acquisition geometry.",
   "problem": "High-resolution brain MRI is important for neuroradiological assessment, yet routine clinical protocols often rely on fast, anisotropic 2D acquisitions, particularly in resource-constrained settings.",
   "results": ""
+ },
+ "697ee0241bd0b33a": {
+  "approach": "To bridge this gap, we introduce GeoScaleSeg-1M, the first million-scale multi-GSD instruction segmentation dataset curated via an automated mask-filtering and reasoning-guided generation pipeline.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Remote sensing (RS) imagery exhibits wide-ranging ground sampling distances (GSDs), leading to drastic differences in object scales and spatial details. existing instruction-driven segmentation models largely overlook GSD variations, limiting their cross-resolution localization and boundary delineation capabilities.",
+  "results": "Spanning GSDs from 0.05m to 153m, GeoScaleSeg-1M contains 768K images, 50\u2026"
  },
  "698010dc1f6b6f2b": {
   "approach": "",
@@ -54816,6 +55428,18 @@
   "prior_work": "",
   "problem": "Cloth-changing person re-identification (CC-ReID) is still very challenging, and no method clearly dominates: methods that lead on one benchmark collapse on the others, because they rest on different identity cues.",
   "results": "We show that a general-purpose vision-language model (VLM), used zero-shot as a judge for reranking a short candidate list, beats the expert retrieval models it reranks by a wide and consistent margin. On the four scenarios of CHIRLA, a long-term CC-ReID benchmark that no publicly released Re-ID model is trained on, reranking the candidates of two frozen experts raises rank-1 on\u2026"
+ },
+ "6a58ee913780b876": {
+  "approach": "We propose response-guided content takeover to sustain multimodal object tracking when RGB input abruptly fails. Across 100 RGBDT500 sequences under 12 controlled conditions, event-window intersection over union (IoU) reaches 0.512 under blackout and 0.514 under severe overexposure.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "The method dynamically shifts template and search content toward depth and thermal observations and stabilizes this transition through temporal gating, with pretrained tracker parameters frozen.",
+  "results": "These scores exceed the highest baseline scores by 0.110 and 0.091, respectively. On DepthTrack, overall F-score\u2026"
  },
  "6a5c3aab34e4cee0": {
   "approach": "We introduce Chronosphere, a spatio-temporal neural field that learns representations of climate. Global bases such as spherical harmonics spread capacity uniformly across space and time.",
@@ -57359,6 +57983,18 @@
   "problem": "While conventional camera-based surveillance systems and metal detectors can provide a sufficient level of security when used appropriately, they have fundamental limitations that reduce their applicability.",
   "results": "A WiFi-based security system has the potential to be a complementary modality that is able to handle occlusions or concealment and is not hindered by strict spatial\u2026"
  },
+ "6f6fa24f97eec26e": {
+  "approach": "In our gradient analysis, the two tasks show little conflict in their optimization directions, as their gradients remain nearly orthogonal.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Unified multimodal models aim to understand, generate, and edit visual content within a single network, so that the same visual knowledge can support perception, reasoning, and synthesis. In practice, however, understanding and generation place different demands on a shared backbone: understanding emphasizes high-level semantics, whereas generation requires fine-grained spatial detail.",
+  "results": "The conflict lies instead in their competing demands on the shared\u2026"
+ },
  "6f6fd877632a3ac8": {
   "approach": "",
   "mode": "heuristic",
@@ -58261,6 +58897,16 @@
   "problem": "A central challenge in embodied recursive self-improvement is enabling agents to convert interaction history into capabilities that persist beyond one world and transfer to later tasks.",
   "results": "We construct MC-EvoBench as a controlled Minecraft benchmark with a fixed catalog of 19 registered evolution chains, including 12 primary evaluation chains and seven\u2026"
  },
+ "71bd68d9328013c0": {
+  "approach": "Training-free resolution promotion through RoPE extrapolation alleviates this cost.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [],
+  "overview": "",
+  "prior_work": "RoPE divides Q and K channels into pairs associated with different spatial frequencies, yet existing methods correct the full pair set regardless of Q/K activity and leave image-token K/V undifferentiated across regions.",
+  "problem": "High-resolution remote-sensing synthesis is important for jointly depicting wide-area layouts and fine-grained infrastructure, but directly training diffusion transformers at such resolutions is prohibitively expensive because self-attention scales quadratically with image tokens.",
+  "results": ""
+ },
  "71bfef6e48261688": {
   "approach": "We propose to evaluate agents on epistemic humility (EH): the agent's willingness to recognize, act on, and communicate uncertainty during task execution.",
   "mode": "heuristic",
@@ -59020,6 +59666,18 @@
   "prior_work": "",
   "problem": "",
   "results": ""
+ },
+ "73102a823604f95f": {
+  "approach": "Here we present DeepEHR, a longitudinal intensive care foundation model pretrained through self-supervised learning on HarmoICU.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Foundation models pretrained on large-scale electronic health records (EHRs) can leverage patients' medical histories to support a wide range of clinical decisions. many existing EHR foundation models are designed for sparse longitudinal records and are poorly suited to modelling the densely recorded clinical events and rapidly evolving patient conditions in intensive care.",
+  "results": "This harmonised dataset comprises 420,830 intensive care stays and more than 348\u2026"
  },
  "7313cd388208f53f": {
   "approach": "We present CoFailMed, an audit of correlated failures in pretrained-encoder pools for medical segmentation. Across five 2D tasks, we evaluate 11 public pretrained encoders (a controlled sample, not a census) using frozen features and separately trained $1\\times 1$ readouts with four seeds per encoder.",
@@ -60589,6 +61247,18 @@
   "overview": "",
   "prior_work": "",
   "problem": "As joint audio-video generation models become more capable, they can generate audio-visual scenes exhibiting three forms of complexity: multi-event composition, multi-layer audio mixture, and asymmetric cross-modal relations. current evaluations largely reuse metrics from earlier simple and unidirectional tasks.",
+  "results": ""
+ },
+ "763a5a887127024c": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Robustness verification of tree ensembles is computationally hard, limiting the scalability of exact verification techniques. Recent research addresses this issue by restricting training to produce models that admit efficient verification, but relies on syntactic conditions that may be unnecessarily restrictive.",
+  "prior_work": "",
+  "problem": "",
   "results": ""
  },
  "764ae4b8321d6a09": {
@@ -62883,6 +63553,18 @@
   "overview": "",
   "prior_work": "First, function pretraining brings trajectories from different embodiments and sampling frequencies into a common representation, learning shared dynamics priors through action reconstruction and consistency across temporal sampling\u2026",
   "problem": "At its core is a shared latent function space that captures the spatial and temporal structure of robot actions.",
+  "results": ""
+ },
+ "7a587d3cd98371bc": {
+  "approach": "We introduce a likelihood-operations-reward (LOR) framework that distinguishes learned candidate distributions, operations that make new structures and processes accessible, and functional targets that guide or evaluate exploration.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Machine learning can identify new materials, predict their properties, and propose synthesis and processing routes. Scientific discovery also requires accessing useful outcomes beyond initial observations.",
   "results": ""
  },
  "7a599875f211bdae": {
@@ -65941,6 +66623,18 @@
   "problem": "We investigate how language models process negation in natural language inference (NLI).",
   "results": "These representations transfer across negation forms and partially to a subset of MNLI."
  },
+ "80fdcd21ef5a9dc8": {
+  "approach": "We present Self-Cleaning Diffusion, a principled and effective framework for training diffusion models from heterogeneous data. Leveraging these ubiquitous samples is critical for scaling generative models.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "In many domains, high-quality data is scarce or expensive to collect, while low-quality and out-of-distribution (OOD) data is abundant.",
+  "results": "Still, principled techniques remain elusive, leaving practitioners to rely on simple heuristics such as high-quality finetuning or explicit quality conditioning. Self-Cleaning Diffusion bridges this gap by decoupling data correction from prior learning.\u2026"
+ },
  "80ff7c03ca07872c": {
   "approach": "Before these models can support early-grade literacy in such languages, we need to know whether they hold the linguistic knowledge of each language that literacy teaching relies on.",
   "mode": "heuristic",
@@ -67809,6 +68503,18 @@
   "problem": "A training-time attention change is usually judged for zero-shot context extension against a dense baseline beyond the training length at the default temperature, $\u03c4= 1$.",
   "results": "Under the standard recipe (fp32 master weights), an 8k-trained baseline is 8-15% miscalibrated at 30k in three seed-paired 365M twins; in one of them this makes the block-sparse-trained twin look 7% better, which calibration removes. In pure-bf16 training without master weights the\u2026"
  },
+ "84c676fec84ae494": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "84ca6713d2ccf0bb": {
   "approach": "To circumvent these problems, we introduce FlowSGS, a flow-based posterior sampling method using Split Gibbs Sampling (SGS) to decompose the posterior into a likelihood step and a prior step.",
   "mode": "heuristic",
@@ -68053,6 +68759,18 @@
    "short feed blurb, not a structured abstract"
   ],
   "overview": "Augmenting a network graph with agentic AI produces a \u201cdigital twin\u201d that can help isolate network failures.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
+ "854415e3ad0cbf5f": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "AI systems can now take a handful of photos of a scene and work out where each photo was taken from and what the scene looks like in 3D. Before the photos reach such a system, they are routinely cropped or resized to fit its input.",
   "prior_work": "",
   "problem": "",
   "results": ""
@@ -68576,6 +69294,16 @@
   "prior_work": "",
   "problem": "",
   "results": ""
+ },
+ "868d3c6be9dfb130": {
+  "approach": "Such interactions can span long horizons, requiring the generated world to remain consistent with the input.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [],
+  "overview": "",
+  "prior_work": "While traditionally driven by discrete controls, real-time video-to-video world models support richer interactions by continuously responding to visual inputs.",
+  "problem": "World models enable interactive generation by evolving virtual environments in response to user actions. these behaviors are often sparsely represented in training data and fragile in aggressively distilled autoregressive generators.",
+  "results": "Mode-seeking distillation can suppress rare interaction trajectories, leaving\u2026"
  },
  "868d3cfad9848c83": {
   "approach": "We develop Prompteina, the first all-atom structure generation model that supports new and broader design objectives specified in natural language, analogous to text-to-image generation.",
@@ -69853,6 +70581,18 @@
   "problem": "Self-improving LLM agents refine answers, not the process that produces those answers.",
   "results": "That operation, $\u03a9$, is applied repeatedly to its own products, reading the traces of the solver stack below together with the code that produced them, then writing the next layer as a strategic pre-process\u2026"
  },
+ "8942655e84d5a7f4": {
+  "approach": "We introduce ClimaSignal, a multi-task transformer framework that jointly models sentiment, emotion, misinformation, and stance using a shared ClimateBERT encoder with PCGrad gradient surgery.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Online discourse surrounding climate and other extreme events evolves rapidly across platforms, creating a heterogeneous data environment in which models trained on static benchmarks may not retain their apparent performance.",
+  "results": "We first integrate six public benchmark sources into a unified 189,821-record corpus and obtain a mean macro-F1 of 0.783, including 0.961 for stance and 0.841 for misinformation.\u2026"
+ },
  "89449a697c12bc8b": {
   "approach": "",
   "mode": "heuristic",
@@ -69864,6 +70604,16 @@
   "prior_work": "",
   "problem": "",
   "results": ""
+ },
+ "89462589c15d3ab9": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [],
+  "overview": "",
+  "prior_work": "Existing sparse attention methods reduce these costs by selectively computing important attention interactions, but their sparsity parameters do not directly translate into predictable runtime speedups, and their budgeting policies may overlook substantial differences in attention characteristics across model components.",
+  "problem": "Diffusion Transformers (DiTs) enable high-quality video generation but incur substantial computational costs due to quadratic spatiotemporal attention, particularly at high resolutions and long video durations.",
+  "results": "We present TASC, a speedup-guided adaptive attention budgeting\u2026"
  },
  "89479a2bd7e48432": {
   "approach": "We introduce EviSafe, an evidence-grounded framework for VLM safety that jointly evaluates natural user-facing behavior, explicit grounding in textual and visual evidence, and behavioral sensitivity to counterfactual changes in safety-critical\u2026 Safelooking behavior may reflect keyword-triggered refusal, missed visual hazards, or over-refusal of benign-sensitive inputs.",
@@ -70271,6 +71021,16 @@
   "problem": "Despite the success of video world models, extending them to multiple agents is difficult because it requires generating several agent-specific video streams that are consistent in time and between agents.",
   "results": ""
  },
+ "8a045fe1e41706b9": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "TokenSpend addresses this limitation by predicting the probability that a run resolves and the expected output length from the task category and a pre-call estimate of input length.",
+  "notes": [],
+  "overview": "",
+  "prior_work": "Existing routing systems overlook the expected token consumption of individual requests.",
+  "problem": "The proposed TokenSpend is a performance and cost aware framework for multi-model large language model (LLM) task routing. Given a set of models with varying costs and task-solving capabilities, a routing system must select the model that best balances performance and token expenditure.",
+  "results": "It then selects the model that\u2026"
+ },
  "8a09784d5bf4a525": {
   "approach": "",
   "mode": "heuristic",
@@ -70458,6 +71218,18 @@
   "prior_work": "",
   "problem": "Implicit generative models based on deep neural networks have revolutionized many scientific fields, from weather research to language generation. their application to\u2026",
   "results": "In the large $p$ (parameter dimension) and small $n$ (sample size) setting, sparsity-inducing priors have been successfully used for linear regression when $p \\gg n$."
+ },
+ "8a51bccb15383a98": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Control with JEPA-style world models typically relies on test-time planning that rolls out a frozen predictor for each task, compounding prediction error and leaving supported reachability unknown. We propose JEPA-CTS, a compile-then-solve control interface in which latent geometry defines state equivalences and recorded transitions alone define connectivity.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
  },
  "8a51f2d7c2e67fc0": {
   "approach": "From the International Stroke Trial we trained four kinds of model (logistic regression, explainable boosting machine, gradient-boosted trees, neural network) for two outcomes on patients randomised earlier, planted one flaw in each of 24 copies (an under-predicted subgroup, a reversed risk factor or an implausible step) and mixed them with the\u2026 We tested the three promises where the answers could be checked.",
@@ -73469,6 +74241,18 @@
   "problem": "Reinforcement learning (RL) methods such as GRPO substantially improve large language model reasoning but often suffer from policy entropy collapse: the loss of sampling diversity weakens exploration and limits further improvement. We investigate a complementary perspective: entropy collapse can also be mitigated by changing which generated rollouts contribute to policy updates.",
   "results": "Under the same sampling budget, not all\u2026"
  },
+ "90792ff83243ea9c": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Video anomaly detection (VAD) aims to identify unusual events and determine when they occur. Temporal context is often essential, as individual observations may not provide enough information to judge whether an event is anomalous.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "90798603585c788c": {
   "approach": "In this paper, we reflect on the use of LLMs in the study of infant syntax learning by providing an epistemological assessment of several studies from this research program.",
   "mode": "heuristic",
@@ -73773,6 +74557,18 @@
   "problem": "Sleep physiology evolves throughout the night, with changes in sleep cycles, respiratory stability, and cardiovascular dynamics. self-supervised learning (SSL) methods for sleep typically process short, fixed-duration windows without explicitly modeling where each window occurs within the full sleep session.",
   "results": "We integrate GTC into three representative SSL frameworks and evaluate them on five\u2026"
  },
+ "90f424aa0b3bbdbc": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Large language models (LLMs) are increasingly used to turn textual descriptions into models (process models, domain models, state machines), but the models they write are often malformed or unfaithful to their description, and the existing remedies (constrained decoding, validation and repair) still leave the expert with an abstract model to review. We propose SGMS (Scenario-Grounded Model Synthesis), a method in which the LLM never writes the abstract model: it writes concrete scenarios under a grammar specialised to the vocabulary of the system, a deterministic synthesiser abstracts them\u2026",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "90fe474591bcf4ae": {
   "approach": "",
   "mode": "heuristic",
@@ -73841,6 +74637,18 @@
   "overview": "",
   "prior_work": "Prior work using offloading and caching remains fundamentally reactive, as systems wait for router outputs before moving experts, leading to inefficient cache utilization and an inability to overlap transfers with compute under tight VRAM budgets.",
   "problem": "Mixture-of-Experts (MoE) models are a compelling architecture for scaling model capacity, making them especially attractive for deployment on resource-constrained, single-GPU systems. this benefit is difficult to realize because expert parameters dominate memory, and token-level routing is dynamic, unpredictable, and skewed.",
+  "results": ""
+ },
+ "911cff9392732fed": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Variations in lesion size and shape, together with poorly defined boundaries, complicate medical image segmentation. We propose a framework that processes each original image and its offline-generated pseudo-depth map in separate branches with a shared, frozen DINOv2 encoder.",
+  "prior_work": "",
+  "problem": "",
   "results": ""
  },
  "911d94b237cb7f42": {
@@ -74271,6 +75079,18 @@
   "problem": "Camouflaged object detection (COD) is an important engineering task in intelligent optical perception, but it remains challenging when targets closely resemble their surroundings.",
   "results": ""
  },
+ "91d42f1b8daa41d1": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Similar prefetching performance need not require similar prefetch activity in CPU-executed computational kernels relevant to machine learning (ML).",
+  "results": "In a fixed, trace-driven matrix-multiplication pilot, L1D IPCP and Berti achieve 0.99799 and 0.99678 instructions per cycle (IPC), respectively -- a difference of approximately 0.12% -- while Berti generates 60.11% fewer L1D prefetch requests. Their useful-to-filled prefetch ratios are 75.39% and 99.78%, respectively; both improve IPC by approximately 47% over no prefetching."
+ },
  "91d5074fb05aebf1": {
   "approach": "",
   "mode": "heuristic",
@@ -74342,6 +75162,18 @@
   "prior_work": "",
   "problem": "Competitive programming problems pose distinctive challenges for Large Language Models, as they demand not only proficient code generation but also advanced algorithmic reasoning. This study presents a Retrieval-Augmented Generation approach specifically designed to enhance the capacity of Large Language Models to address such problems.",
   "results": "We conducted an evaluation\u2026"
+ },
+ "91f1460d976c2515": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Behavioral experiments are increasingly used to study artificial intelligence, yet language models are trained on descriptions of those experiments. Here we asked how often models misreport for gain and whether recognizing the experiment changes this.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
  },
  "91f3174d6ae22509": {
   "approach": "",
@@ -74741,6 +75573,18 @@
   "problem": "EEG foundation models have shown strong transfer performance, but the added value of EEG-specific pretraining relative to readily available cross-modal pretrained models remains insufficiently characterized. We ask whether a structured visual expression of EEG can enable strong decoding without EEG-specific pretraining.",
   "results": "Temporal morphology becomes visible as local amplitude contrasts and repeated\u2026"
  },
+ "932f79157dbe6486": {
+  "approach": "We propose epsilon-Pareto pair selection, which admits a training pair only when one prompt variant strictly dominates another on both F1_PASS and F1_FAIL simultaneously, eliminating ambiguous pairs where one class gains at the other's\u2026",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Improving an already-strong prompt is qualitatively harder than discovering one: gains are subtle, headroom is limited, and labeled items are costly - especially in specialised legal domains where failure cases require subject-matter expertise to identify. We address the question of how few labeled items suffice for reliable preference-based prompt alignment.",
+  "results": ""
+ },
  "932fe34bad728f30": {
   "approach": "",
   "mode": "heuristic",
@@ -74751,6 +75595,18 @@
   "overview": "Kuken Industries uses the OpenAI API to search 70 years of cooling tower drawings. Engineers can find the drawing for a repair in 4.5 minutes, down from nearly an hour.",
   "prior_work": "",
   "problem": "",
+  "results": ""
+ },
+ "934c7a671fb1724b": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "It also exposes a key limitation of existing reinforcement learning-based visual grounding methods: standard reward normalization tends to under-optimize clinically important hard samples, such as small instruments, occluded\u2026",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Surgical reasoning segmentation requires a model to infer the target instrument or anatomical structure from an implicit clinical query and produce a pixel-level mask. This setting is far more challenging than category-level surgical segmentation, as targets are specified by functional role, spatial relation, or anatomical interaction rather than explicit class names.",
   "results": ""
  },
  "934d351a45128382": {
@@ -75430,6 +76286,16 @@
   "prior_work": "",
   "problem": "Large language models rely on prompt context to perform in-context learning, follow formats, and adapt to local evidence. This ability, however, also raises a robustness concern: models may reuse irrelevant tokens from earlier context when answering a later query.",
   "results": "Prior work identifies this behavior as contextual entrainment and finds attention heads whose ablation reduces it, arguing that these heads are largely task- or relation-specific. But are the mechanisms behind contextual entrainment truly isolated by relation, or do relation-conditioned searches recover reusable components shared\u2026"
+ },
+ "94880a8a4dc9e911": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [],
+  "overview": "",
+  "prior_work": "Existing tactile language models typically align tactile features with an external vision and language space before passing them to a text LLM through a prefix or adapter.",
+  "problem": "Foundation models are moving from interpreting observations toward supporting embodied interaction, making physical understanding an increasingly important capability. this endpoint design does not match the hierarchical perceptual interface now shipped by multimodal LLMs (MLLMs) built on DeepStack,\u2026",
+  "results": ""
  },
  "948f361e37100957": {
   "approach": "",
@@ -76345,6 +77211,18 @@
   "problem": "Autonomous racing confronts significant challenges in safely overtaking Opponent Vehicles (OVs) that exhibit uncertain trajectories, stemming from unknown driving policies. To address these challenges, this study proposes heterogeneous kernel metrics for Deep Kernel Learning (DKL), designed to robustly capture the diverse driving policies of OVs, and carry out precise trajectory predictions along with the associated uncertainties.",
   "results": "A key virtue of the proposed kernel metrics lies in their ability to align similar driving policies and disjoin dissimilar ones in an unsupervised manner, given\u2026"
  },
+ "966357f1004417c2": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Interpretability methods often select the behaviors used to evaluate them, so measured success may depend on both the method and the selected concepts. Natural Language Autoencoders (NLAs) describe model activations in text and reconstruct edited descriptions to steer output.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "96670aeff66e996d": {
   "approach": "",
   "mode": "heuristic",
@@ -76955,6 +77833,18 @@
   "problem": "As large language models are increasingly used in data-scarce and evolving task scenarios, few-shot in-context learning (ICL) has become a key paradigm for task adaptation. direct ICL often uses a small set of examples without explicitly abstracting task rules, making it sensitive to example construction.",
   "results": "In contrast, human learners often reduce such sensitivity by first summarizing task rules from examples and then applying them to new instances."
  },
+ "97b7f915e7a51986": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Vision-language models such as CLIP exhibit strong zero-shot generalization but remain highly vulnerable to adversarial perturbations. Most existing adversarial fine-tuning methods primarily constrain the clean/reference state and the final adversarial state, leaving the progressive semantic drift between them unsupervised.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "97bdb12ba2c27f8d": {
   "approach": "",
   "mode": "heuristic",
@@ -77214,6 +78104,18 @@
   "prior_work": "",
   "problem": "",
   "results": ""
+ },
+ "986371ab1ee3784f": {
+  "approach": "To address this problem, we propose Compensated Tail\u2026",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Visual anomaly detectors are typically evaluated using threshold-free metrics, yet real-world inspection systems rely on fixed decision thresholds.",
+  "results": "Changes in illumination or exposure can shift anomaly scores, leading to excessive false alarms. Naively recalibrating thresholds from unlabeled score streams is unsafe, as an increase in defect prevalence can raise the threshold and suppress genuine anomaly detections."
  },
  "98715385143d0d18": {
   "approach": "We introduce Discrete Beckmann Transport Models (DBTM), built on a time-independent flow whose autonomous transport map provably carries any point in the ambient space to a fixed point on the vertices of the simplex in a single step.",
@@ -78079,6 +78981,18 @@
   "problem": "",
   "results": ""
  },
+ "9a28f8fca1d513d4": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Long-horizon coding agents spend much of a run writing files, and every edit is two jobs: change what was asked, and reproduce the rest of the file exactly. Targeted edits skip the second job but break when their search strings fail to match; a whole-file rewrite is robust but pays one sequential forward pass per reproduced token.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "9a2f8ccdce37a143": {
   "approach": "In this work, we introduce Prefix-State Hybrid Block Attention (PHBA), which replaces local sliding-window attention with top-k block-sparse retrieval and couples each retrieved block with a compact prefix state summarizing its\u2026",
   "mode": "heuristic",
@@ -78885,6 +79799,18 @@
   "problem": "",
   "results": ""
  },
+ "9b82ed1accd2294e": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Multimodal sentiment analysis (MSA) predicts utterance-level sentiment from language, acoustic prosody, and visual behavior. Nonverbal cues are observable but context-dependent, as the same cue can signal agreement, sarcasm, or politeness depending on its temporal unfolding and co-occurring speech.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "9b863c07190d0897": {
   "approach": "",
   "mode": "heuristic",
@@ -79001,6 +79927,18 @@
   "problem": "",
   "results": ""
  },
+ "9bcf0c8a87cc6424": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Progressive lossless coding lets one bitstream of a triangle mesh be decoded into successively finer levels of detail while recovering the quantized mesh exactly, but the octree coder of Peng and Kuo, a representative geometry-driven progressive coder, is markedly less compact than current single-rate codecs. We trace this gap to its probability model: symbols are coded with hand-designed pseudo-probabilities, and the correlated symbols of an octree cell are treated as independent.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "9bd69c318f15b2bd": {
   "approach": "",
   "mode": "heuristic",
@@ -79012,6 +79950,16 @@
   "prior_work": "",
   "problem": "In K-12 mathematics tutoring, student-tutor dialogue provides rich evidence of learners' problem-solving processes and sources of difficulty. the validity of these model-generated interpretations remains insufficiently understood.",
   "results": "In this exploratory study, we examine the validity of LLM classifications of five student failure modes in\u2026"
+ },
+ "9bd91e607074755d": {
+  "approach": "We introduce LoRD, a scalable transformer-based scene tokenizer that encodes arbitrary camera configurations into a fixed-size set of latent tokens.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [],
+  "overview": "",
+  "prior_work": "Existing geometry-based approaches rely on explicit spatial representations that constrain architectural scalability, while geometry-agnostic models often struggle with camera variations.",
+  "problem": "Vision-centric autonomous driving models are typically developed for fixed camera configurations, limiting their generalization to vehicles with different camera rigs.",
+  "results": "LoRD operates on canonical virtual cameras to improve robustness to intrinsic variations ."
  },
  "9bdad9a470c60aca": {
   "approach": "To tackle these issues, we present ELite++, an efficient extension of ELite that combines automatic window-based registration, aligned-session dynamic object removal, and compact Voxel Ratio Map integration.",
@@ -80361,6 +81309,16 @@
   "problem": "We distill a configuration-dependent generative energy into an Ising model with fixed pairwise couplings for a quantum annealer. The student contains auxiliary spins whose Boltzmann weights can be summed exactly to obtain a visible free energy.",
   "results": "We fit this score to the frozen HyperIsing teacher's energy differences within each class, centered energies, and class probabilities. The visible score supports classification and restoration of MNIST images, and samples from the joint Ising Hamiltonian decode to images conditioned on a requested digit."
  },
+ "9e4231c32b03a5c3": {
+  "approach": "We propose EgoMax3D, a coarse-to-fine framework that repairs a regressed pose with independent evidence,\u2026",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [],
+  "overview": "",
+  "prior_work": "Prior methods either regress the pose and never revisit its errors, or release uncertain joints to a motion prior that makes them plausible but not necessarily correct.",
+  "problem": "Egocentric full-body 3D reconstruction from head-mounted multi-view fisheye cameras is key to scalable robot learning from human demonstrations, yet remains challenging due to severe self-occlusion, strong foreshortening, and existing datasets dominated by standing and walking, which leave rare postures under-represented.",
+  "results": ""
+ },
  "9e43763c8690f0c3": {
   "approach": "",
   "mode": "heuristic",
@@ -81313,6 +82271,18 @@
   "problem": "",
   "results": ""
  },
+ "a034e222bb8aec05": {
+  "approach": "To address this, we propose Despa, a Depth-grounded spatial VLMs that injects depth-based geometric information via Geometric Positional\u2026",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Vision-Language Models (VLMs) excel at open-world 2D perception but struggle with precise metric spatial reasoning, a key requirement for applications like autonomous driving, navigation, and embodied intelligence. We identify this as a structural limitation: images are 2D projections of the 3D world, inherently suffering from projective ambiguity, while VLM components favor semantic understanding and rely on 2D positional bias, leading to Spatial Collapse.",
+  "results": ""
+ },
  "a03aa6b62b5408fa": {
   "approach": "",
   "mode": "heuristic",
@@ -81472,6 +82442,18 @@
   "prior_work": "",
   "problem": "Autoregressive decoding remains a bottleneck for vision-language models.",
   "results": "Speculative decoding reduces this cost through parallel verification, but text-matched reuse can preserve successor rankings that are incompatible with the current visual input. A residual predictor or a same-root historical transition estimates the state after the draft root."
+ },
+ "a09ccd8a843a27f8": {
+  "approach": "we develop a time-intensity curve-guided\u2026 lacking CEUS-specific knowledge and evidence-conclusion alignment, models are prone to hallucination and limited phase reasoning.",
+  "mode": "heuristic",
+  "next_steps": "To address these limitations, we propose PGR-CEUS, to our knowledge the first phase-grounded, interpretable diagnostic model for CEUS video.",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Vision-language models (VLMs) excel at natural video understanding yet remain limited in contrast-enhanced ultrasound (CEUS) video diagnosis. Diagnostic evidence concentrates in a few key phases of long video, missed by content-agnostic uniform sampling.",
+  "results": ""
  },
  "a09d01605b2907d5": {
   "approach": "We introduce Forward CIP (F-CIP), an RL-native formulation of the Controllable Information\u2026",
@@ -82109,6 +83091,18 @@
   "problem": "",
   "results": ""
  },
+ "a1fc43f747f29dfd": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Makeup synthesis is an important task in digital portrait editing. While existing methods perform well in reference-guided makeup transfer, automatic portrait-editing systems may receive neither an explicit makeup reference nor a target style.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "a1fe23e7c8532bcf": {
   "approach": "",
   "mode": "heuristic",
@@ -82722,6 +83716,18 @@
   "prior_work": "",
   "problem": "",
   "results": ""
+ },
+ "a2fca37cd28eb19a": {
+  "approach": "We present DyVerif, a target-stable fact-verification framework that separates target\u2026 We call this failure verification-target drift.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Fact-verification systems use adaptive workflows to decompose claims and acquire evidence through retrieval, tools, and multi-agent reasoning.",
+  "results": "These workflows can improve verification but may alter the claim by dropping qualifiers such as time, quantity, attribution, or comparison scope. Existing methods improve decomposition or retrieval independently but do not explicitly prevent downstream execution from changing an accepted verification target."
  },
  "a2fce31251dcfdc6": {
   "approach": "We present EpiMind, a graph world model framework for constrained epidemic policy planning across regions.",
@@ -83941,6 +84947,16 @@
   "problem": "Perceiving and remembering the visual world is fundamental to navigating and interacting with our environment. Current 4D foundation models, such as camera-controllable video models or 4D reconstruction models, can perceive and reconstruct dynamic environments, but how well they remember what they have perceived remains an open question.",
   "results": "Existing benchmarks largely rely on pixel-level metrics and lack ground truth for objects once they leave the field of view, making them unable to evaluate visual memory in an object-centric manner against references."
  },
+ "a55877f5a5e491c6": {
+  "approach": "To address these issues, we present DirMamba, a structure-guided directional Mamba framework with uncertainty supervision. First, we use structure tensors to dynamically and explicitly select intra-patch\u2026",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [],
+  "overview": "",
+  "prior_work": "Existing work focuses on degradation-type modeling and degradation-aware architecture design.",
+  "problem": "All-in-one image restoration aims to recover the underlying clean images from inputs affected by different degradation types or their mixtures using a unified model. the importance of preserving the directionality of local textures and recovering global background contours is overlooked.",
+  "results": ""
+ },
  "a5590dddfa82b652": {
   "approach": "",
   "mode": "heuristic",
@@ -84023,6 +85039,18 @@
   "overview": "",
   "prior_work": "",
   "problem": "3D object detection is critical for intelligent transportation systems. LiDAR has been widely adopted for accurate geometric measurements; however, purely geometric representations remain ambiguous under sparse observations and occlusions, while cross-sensor multimodal fusion suffers from calibration and synchronization errors.",
+  "results": ""
+ },
+ "a57ec57dfa50a1d6": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "When a conversational persona slides, where does the slide live: in a hidden state the model carries forward, or in the text of the window itself? We answer by intervention, and the answer is the window.",
+  "prior_work": "",
+  "problem": "",
   "results": ""
  },
  "a58168d4efbb4378": {
@@ -87477,6 +88505,16 @@
   "problem": "",
   "results": ""
  },
+ "ac3657ef2cbbb360": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [],
+  "overview": "",
+  "prior_work": "We evaluated 14 LLMs and three conventional machine translation systems (Google Translate, NLLB, and MADLAD-400) on approximately 600 source-grounded examples across machine translation and question answering, spanning news, legal, and\u2026",
+  "problem": "Hallucination in large language models (LLMs) is a critical challenge, particularly for low-resource languages where fluent outputs may lack supporting evidence.",
+  "results": "Although hallucination has been extensively studied in high-resource settings, Sinhala lacks a dedicated benchmark study. We introduce HalluSination, the first benchmark for hallucination in Sinhala."
+ },
  "ac39fb19753a73fd": {
   "approach": "",
   "mode": "heuristic",
@@ -87826,6 +88864,16 @@
   "prior_work": "",
   "problem": "When an authorization policy blocks an agent's tool call, the audit log should name the facts that forced the decision and nothing more.",
   "results": "For an executable policy over an enumerable context space this minimal sufficient reason can be computed exactly, so an explanation is scored against ground truth rather than a proxy for it. The explainer sees one request and one decision, never the policy, and has thirty turns in which it may call the policy on altered requests and ask whether a candidate set of\u2026"
+ },
+ "ad25af8186f99ee5": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [],
+  "overview": "",
+  "prior_work": "Existing long-video benchmarks mainly evaluate single-video understanding, while multi-video benchmarks typically use short clips.",
+  "problem": "Reasoning across multiple long-form videos requires models to find sparse evidence within each video and link related entities, events, and narratives across streams.",
+  "results": "We introduce CLoVR-Bench, a comprehensive benchmark for Cross-Long-Video Reasoning with 2,000 expert-annotated QA pairs over 400 long-form videos. Its three-level taxonomy covers Comparative Analysis, Tracking and Retrieval, and Integrated Reasoning, spanning 14 tasks and 36 subtasks that diagnose\u2026"
  },
  "ad2865dfdcf22508": {
   "approach": "In this paper, we study the multi-view stereo (MVS) problem with known camera parameters and propose a novel approach that bridges conventional MVS and FF methods.",
@@ -88785,6 +89833,18 @@
   "overview": "",
   "prior_work": "",
   "problem": "Generative models have shown strong potential for positron emission tomography (PET) image reconstruction. Although diffusion model-based reconstruction methods have demonstrated promising performance, they often require many reverse sampling steps with data-consistency updates incorporated into the sampling process.",
+  "results": ""
+ },
+ "af1ba74f36592a6f": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Pretrained large vision-language models (LVLMs) can overlook fine-grained evidence in high-resolution images. Selective zooming can reveal such evidence, but identifying informative regions and preserving the context required for answering remain challenging.",
+  "prior_work": "",
+  "problem": "",
   "results": ""
  },
  "af1e91b8087763b9": {
@@ -93375,6 +94435,18 @@
   "problem": "Reinforcement learning (RL) post-training provides a direct way to align diffusion models with human preferences and task-specific rewards. current RL algorithms for diffusion models remain fragmented: reverse-trajectory methods rely on discretized likelihood ratios, whereas forward-matching methods train on reward-labeled noising versions of the rollout samples.",
   "results": ""
  },
+ "b80418ae300091cf": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Reinforcement learning (RL) has emerged as an effective approach to post-training vision-language-action (VLA) models. coarse-grained task-outcome rewards leave intermediate achievements unrewarded in failed rollouts and provide delayed feedback in successful ones, limiting sample efficiency and complicating credit assignment.",
+  "results": "we propose Every Step Counts (ESC), a milestone-guided framework for VLA post-training that rewards verified intermediate achievements at their completion times to enable learning from partial successes and reduce feedback delays."
+ },
  "b81e012136b6e4fb": {
   "approach": "",
   "mode": "heuristic",
@@ -95465,6 +96537,16 @@
   "problem": "Many scientific simulations are computationally expensive, limiting their use in simulation-based inference, uncertainty quantification, and decision making.",
   "results": ""
  },
+ "bc39b1b0cfe526d5": {
+  "approach": "We introduce FAINT, a configurable generator of infrared small-target video with sub-pixel target states, multiple mask conventions and per-frame records of the generation settings and measured output.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [],
+  "overview": "",
+  "prior_work": "These conditions vary together in existing benchmarks, and most are absent from their annotations.",
+  "problem": "Understanding why an infrared small-target detector fails requires separating the effects of target contrast, size, motion, background and sensor noise.",
+  "results": "It combines pixel-integrated target models with target-cleaned real backgrounds and solves target amplitude for a requested local contrast."
+ },
  "bc3bacfd06b2ff79": {
   "approach": "This paper showcases CropSentry, a low-cost, ground-based multi-robot system that uses multimodal leaf sensing to continuously monitor crop health by tracking stress levels.",
   "mode": "heuristic",
@@ -95813,6 +96895,18 @@
   "problem": "Equivariant machine learning interatomic potentials (MLIPs) promise atomistic simulations with accuracy approaching that of quantum-mechanical calculations. the high computational cost of their core Clebsch--Gordan tensor product (CGTP) convolutions severely limits model scalability and efficiency.",
   "results": "Built on node-centric execution, LunaTP exploits path-group parallelism and multi-level reuse to accelerate CGTP convolutions and higher-order derivative computation while preserving the underlying\u2026"
  },
+ "bcb8111336955e5d": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "When an object is hidden, humans remember both what it looks like and where it is. We ask whether video-language models (VLMs) do.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "bcc3275c489eafcb": {
   "approach": "",
   "mode": "heuristic",
@@ -95987,6 +97081,18 @@
   "overview": "As quantum hardware scales to larger devices, the classical software layers that interface with it must evolve in step. Postprocessing routines developed and tested primarily in simulator settings can encode assumptions that no longer hold on utility-scale devices, leading to data loss that can be difficult to detect from high-level model outputs alone.",
   "prior_work": "",
   "problem": "",
+  "results": ""
+ },
+ "bcf98def280cd325": {
+  "approach": "We propose a domain-knowledge-guided hybrid framework that bridges clinical biomechanical expertise with data-driven machine learning. Our approach features five key components: (1)~a hierarchical data cleaning pipeline with double-pass temporal smoothing and\u2026",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "This report presents our solution to the CVPR 2026 AI for Children Challenge (CV4CHL), which focuses on children's gait visual analysis from 2D keypoint sequences. The challenge comprises two tracks: Edinburgh Visual Gait Score (EVGS) prediction (Track~1) and gait pattern classification of Bilateral Spastic Cerebral Palsy (Track~2).",
   "results": ""
  },
  "bd055369dbe5e677": {
@@ -96304,6 +97410,18 @@
   "prior_work": "",
   "problem": "Recent work on robot manipulation has focused on specialist policies trained on demonstrations.",
   "results": "We show that generalist AI models can control manipulators more reliably than specialist policies such as vision-language-action models (VLAs) and world-action models (WAMs). AMP1 achieves state-of-the-art results on\u2026"
+ },
+ "bdacf525b6914abe": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Riemannian Laplace approximations can follow a posterior ridge while assigning incorrect probabilities to different parts of it. We ask whether this mismatch can be removed by freely choosing the geodesics' starting point and the tangent Gaussian's mean and covariance under a prescribed regularized Fisher metric.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
  },
  "bdb917c9e768cf94": {
   "approach": "We introduce Scaffold, a topology-based, unsupervised graph sparsification framework derived from support graph theory preconditioners.",
@@ -99148,6 +100266,18 @@
   "prior_work": "",
   "problem": "",
   "results": ""
+ },
+ "c376931cbbf5594f": {
+  "approach": "In this paper, we study knowledge editing from a circuit-level perspective.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Knowledge editing aims to update the factual knowledge of large language models (LLMs) without full retraining, while preserving unrelated knowledge and general capabilities. their edited knowledge often fails to generalize to downstream reasoning scenarios, particularly multi-hop questions that require the updated fact to be composed with other pieces of knowledge.",
+  "results": "Recent methods inspired by the 'FFN-as-memory' view have achieved promising results on single-hop factual editing."
  },
  "c3772722dd9bd2d7": {
   "approach": "",
@@ -104313,6 +105443,18 @@
   "problem": "The quadratic complexity of dense self-attention remains a central bottleneck for long-context language modeling. We argue that attention approximation should instead be approached as a geometric problem, with the relevant interaction geometry learned from data: natural-language dependencies are input-dependent and difficult to prescribe in advance, so the model should learn where positional relevance can decay and where broader interactions must be preserved.",
   "results": ""
  },
+ "ccd8303ddc62a514": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "In production intelligent document processing (IDP), extraction determines whether a downstream business process can proceed. In insurance servicing, handwritten identity fields must reconcile with a carrier's system of record (SoR) before a transaction can auto-advance rather than enter human review, so a single misread character can turn a processable document into a manual-review case.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "ccdac11e3c84cbfe": {
   "approach": "",
   "mode": "heuristic",
@@ -104757,6 +105899,16 @@
   "problem": "",
   "results": ""
  },
+ "cdb180cc31595e50": {
+  "approach": "We use a retinal foundation model for severity estimation and a second vision encoder for spatial features. We train on FGADR and MMRDR and evaluate a fixed checkpoint\u2026",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [],
+  "overview": "",
+  "prior_work": "The model learns from images with different annotation types through masked losses, auxiliary lesion supervision and an objective that penalizes errors around moderate disease.",
+  "problem": "Visara is a model for grading diabetic retinopathy and segmenting retinal lesions from color fundus photographs. Training these tasks jointly is difficult because pixel-level lesion annotations are scarce and disease grades are unevenly represented.",
+  "results": ""
+ },
  "cdb5d56b0204c198": {
   "approach": "We propose DynSHAP, a SHAP framework suited specifically for dynamic survival analysis.",
   "mode": "heuristic",
@@ -104859,6 +106011,18 @@
    "short feed blurb, not a structured abstract"
   ],
   "overview": "Retrieval-augmented generation (RAG) is often used to address outdated knowledge by providing external evidence. But retrieval helps only when that evidence is still valid.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
+ "cdedfde297778a0d": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "We give explicit strongly polynomial bounds for finite deterministic turn-based games on $n$ vertices and $m$ directed edges. For integer-reward mean-payoff games, $O(m+n^{183})$ arithmetic operations suffice to compute all values and optimal positional strategies for both players.",
   "prior_work": "",
   "problem": "",
   "results": ""
@@ -107155,6 +108319,18 @@
   "problem": "Time series forecasting is typically framed as learning a direct mapping from historical to future observations in the observation space. sequences of observations generally provide only a partial view of the dynamics of the underlying system, with future observations being shaped by latent dynamics.",
   "results": "Recent latent-space forecasting methods thus achieve improved performance by predicting future observations from latent-space representations of historical observations rather than directly forecasting future observations in the observation space. Next, while future observations are\u2026"
  },
+ "d1f2d3fb2f267fc0": {
+  "approach": "Based on this formulation, we propose Bayesian-Skill (B-Skill), a method that trains\u2026 Generating or revising a skill should therefore use that model's behavior.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Skills allow large language model (LLM) agents to reuse experience across related tasks. the same skill may help one model but harm another, so skill utility depends on the model that follows it.",
+  "results": "Supervised fine tuning (SFT) defines a prior over plausible candidates, while paired executions provide behavioral evidence about their effects on the recorded source task."
+ },
  "d1ff70101c89ebf8": {
   "approach": "To allow for better expressiveness beyond flattened scene graphs, we build EMG\u2026 EMG extracts structured, high-order knowledge such as named entities, conversations, claims, and events across real-world videos of various length.",
   "mode": "heuristic",
@@ -107611,6 +108787,16 @@
   "problem": "",
   "results": ""
  },
+ "d2f809aac2a7f410": {
+  "approach": "We propose a multi-agent video world model with 3D Anchor Attention, which uses shared 3D anchors to guide information exchange across agents according to scene geometry.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [],
+  "overview": "",
+  "prior_work": "Existing approaches share information across agents but leave spatial correspondences between their video tokens largely implicit.",
+  "problem": "Multi-agent video world models generate future observations for agents moving through a shared environment. A central challenge is maintaining scene consistency across agents, especially when generating regions not visible in their initial frames.",
+  "results": "These anchors gather features from video tokens\u2026"
+ },
  "d2f85934f00c3b73": {
   "approach": "",
   "mode": "heuristic",
@@ -107704,6 +108890,18 @@
   "prior_work": "",
   "problem": "",
   "results": ""
+ },
+ "d338b2c28db7d5e2": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "We profile the spans of five Spanish NER datasets (CoNLL-2002, CAPITEL, MultiCoNER I, WikiANN and PharmaCoNER) along these dimensions, using a package that we release and that works on any BIO-encoded dataset.",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Named entity recognition (NER) systems are usually compared by a single F1 score on a fixed test set.",
+  "results": "That score says little about what the test set asks of a system: how many test spans were already seen in training, whether they carry consistent labels, and whether new spans resemble training spans. In the two newswire datasets (CAPITEL and CoNLL-2002), about two thirds of the test\u2026"
  },
  "d33ccf89dda07715": {
   "approach": "",
@@ -108752,6 +109950,18 @@
   "prior_work": "",
   "problem": "Large language models are increasingly used as agentic workflow executors, yet existing training data and benchmarks largely assume informationally complete, single-turn queries.",
   "results": "Our analysis of 16K real-world sessions shows that 75.9% of interactions are multi-turn, revealing a substantial gap between how users interact with agents and how such systems are trained and evaluated. PersonaForge combines a four-dimensional persona space, SOUL-driven behavioral control\u2026"
+ },
+ "d510c240d09f35bd": {
+  "approach": "We present Depth Hybrid Attention (DHA), which preserves the efficiency advantages of hybrid attention architectures while outperforming both full attention and standard hybrid baselines. To preserve temporal efficiency and avoid representation mismatch across heterogeneous layers, we isolate layers by attention type into separate depth banks and tailor depth-routing schemes to each mechanism.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "DHA introduces cross-layer aggregation along the vertical depth dimension prior to temporal attention.",
+  "results": "This design expands the effective context scope across layers while keeping temporal\u2026"
  },
  "d51214045b460b96": {
   "approach": "",
@@ -110001,6 +111211,18 @@
   "problem": "",
   "results": ""
  },
+ "d7ad39e45ebfce24": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Cardiac segmentation assigns a mask to a specified image plane, although useful anatomical evidence may lie in neighboring slices or another cardiac phase. MedSegHarness (MSH) controls how a frozen vision-language model acquires this evidence under specified image-view budgets while keeping the prediction target fixed.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "d7aed99401987be6": {
   "approach": "",
   "mode": "heuristic",
@@ -110251,6 +111473,18 @@
   "problem": "Embodied Spatial Reasoning (ESR) is central to deploying Vision-Language Models (VLMs) in real-world embodied tasks, yet remains inadequately evaluated.",
   "results": "In light of this, we present Lost on Campus, a benchmark for evaluating ESR in large-scale real-world outdoor 3D environments reconstructed by 3D Gaussian Splatting. Our benchmark introduces a unified\u2026"
  },
+ "d8284125e345f04b": {
+  "approach": "We introduce Robo3DSG (Robot 3D Scene Graph), a dataset and benchmark that measures spatial understanding at the level of the relation.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "A vision-language-action model (VLA) that succeeds 99% of the time on LIBERO-Spatial can still fail to tell the correct object when visually identical objects are rearranged.",
+  "results": "Current benchmarks cannot expose this, because they score whether a task finished, and cannot distinguish between errors in selecting the intended object based on its spatial relation and errors in achieving the requested relation. The dataset contains 38k demonstrations over 400\u2026"
+ },
  "d82b360fb39b8aae": {
   "approach": "",
   "mode": "heuristic",
@@ -110322,6 +111556,18 @@
   "prior_work": "",
   "problem": "Machine learning Earth-system models are becoming increasingly important, and so is their development. Yet, developing these models remains challenging: the graph is built algorithmically with little intuition about the final result beyond static plotting, which requires extra work and is often not detailed enough.",
   "results": ""
+ },
+ "d8543f14a4add417": {
+  "approach": "We propose CRISP, a training-free coarse-to-fine framework that first constructs a\u2026 We trace this failure to a dual deficiency: contextual isolation deprives the LLM of cross-cluster awareness, while unfiltered intra-cluster noise obscures each cluster's distinctive identity.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "When large language models (LLMs) generate topic labels in standard pipelines, each label is produced in isolation from the rest of the document collection.",
+  "results": "We show that this lack of global context leads to Topic Dilution: labels that are semantically valid but systematically too broad to differentiate between clusters."
  },
  "d856d38b7771b7e5": {
   "approach": "",
@@ -110477,6 +111723,18 @@
    "short feed blurb, not a structured abstract"
   ],
   "overview": "When a language model is fine-tuned to follow instructions, or further pretrained on a new subject, it often gets worse at predicting standard web text. This is known as \"forgetting.\" We ask whether this loss can be undone by simple, fixed adjustments to the model's final token predictions.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
+ "d8c5e23d7f141e73": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Ask an instruction-tuned LLM to do nothing -- send an empty message, a bare \"Hi.\", or pure whitespace -- and before it writes a single word, its internal state has already settled into a specific configuration. We call this the default assistant mode, and we show it is not a vague intuition but a measurable, causally load-bearing direction in the residual stream.",
   "prior_work": "",
   "problem": "",
   "results": ""
@@ -111045,6 +112303,18 @@
   "overview": "",
   "prior_work": "Existing datasets in this domain are often fragmented across modalities, annotation schemes, and formats, limiting their ability to support integrated analyses of real-world collaborative processes. Starting from an existing\u2026",
   "problem": "Modeling team interactions in high-stakes environments such as operating rooms is critical for understanding how coordination, communication, and individual behaviors shape team performance and safety outcomes. We address this limitation by introducing an extended multimodal dataset for surgical team interaction analysis, built from real operating room recordings.",
+  "results": ""
+ },
+ "d9f84b977d1f4863": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "The discovery of critical earth resources and the accurate mapping of the planet's tectonic and structural boundaries present major challenges for modern earth science. Both tasks have sparse positive observations but lack reliable negative labels.",
+  "prior_work": "",
+  "problem": "",
   "results": ""
  },
  "d9fde583ad73a8f9": {
@@ -112040,6 +113310,18 @@
   "prior_work": "",
   "problem": "Repeated robotic monitoring requires localization across visits to the same environment, even if the environment changes. In this paper, we address visual multi-session registration of a new data recording (the query session) to a previously reconstructed reference map.",
   "results": "Such changes can substantially reduce persistent visual content, and repetitive structures can lead to incorrect cross-session correspondences. Under substantial visual and structural changes, cross-session localization may be possible only for parts of the trajectory."
+ },
+ "dbd975395ebe6c98": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Users' characteristics---such as cognitive profiles or social motivations---shape how they engage with robots in everyday settings, indicating the importance of considering user diversity in Human-Robot Interaction (HRI). In particular, neurodivergent (ND) users' motivations and interaction patterns can differ from neurotypical (NT) users.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
  },
  "dbde5cbbf8fd7f5d": {
   "approach": "",
@@ -115599,6 +116881,18 @@
   "problem": "Generative AI is reaching children's education faster than its governance can keep pace, yet checking a tool against children's rights remains manual, expert-dependent, and slow.",
   "results": "We propose the Child Rights Impact Score (CRIS), an evidence-linked measure across five dimensions: safety, privacy, transparency, autonomy, and non-discrimination. ChildAI-Gov reads an EdTech tool's privacy or AI policy and scores each dimension by combining a\u2026"
  },
+ "e2bf870d6e8eb089": {
+  "approach": "Using MedGemma-4B and Qwen2.5-VL-7B on CXReasonBench, we separate target repair, subsequent-answer correctness, and whole-chain completion. On 90 matched cases, tools repair 61/85 initially wrong first-anatomy answers for MedGemma and 59/78 for Qwen.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Medical vision-language models answer sequences of questions about chest X-rays. We study whether correcting one wrong answer helps them answer the remaining questions correctly.",
+  "results": "MedGemma gains four correct continuations and loses one; Qwen gains none and loses two. All seven newly completed Qwen chains already had correct continuations.\u2026"
+ },
  "e2c1fca5edd5b679": {
   "approach": "",
   "mode": "heuristic",
@@ -116253,6 +117547,16 @@
   "problem": "",
   "results": ""
  },
+ "e424125347b2bd84": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [],
+  "overview": "",
+  "prior_work": "Such failures are common in fine-grained recognition, where classes differ by subtle cues and only a few real shots are available. Existing methods improve the generator or its prompts, but train on every image they sample.",
+  "problem": "Image generation models are increasingly used to produce training data for classification tasks in which real data is scarce. Yet generated images do not always show the class they were generated for, and a classifier trained on them learns from the wrong examples.",
+  "results": "We instead select which generated images to train on. We sample a pool larger than the training budget, and\u2026"
+ },
  "e42a55bd6f9d8a1c": {
   "approach": "",
   "mode": "heuristic",
@@ -116592,6 +117896,18 @@
   "prior_work": "Meta-optics offer a compact, lightweight, and potentially low-cost alternative to conventional refractive optics, making them attractive for size, weight, and power (SWaP)-constrained systems.",
   "problem": "The mid-wave infrared (MWIR, 3-5 microns) is indispensable for thermal sensing, gas detection, long-range imaging, and free-space optical communications. their strong chromatic dispersion has largely restricted imaging to narrow spectral bands.",
   "results": "Here, we demonstrate broadband imaging across the full 3-5 micron MWIR band using a single-layer silicon metasurface coupled with computational\u2026"
+ },
+ "e4b29200bb2bc916": {
+  "approach": "We introduce ZGCM-1.5-27B, a fully open model built from Qwen3.8-27B. Through Environment-Task RSI, we iteratively convert model failures into new executable tasks and environments and collect verified successful trajectories.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "We study a form of benchmaxxing: using public benchmarks to diagnose capability gaps and guide post-training on newly constructed tasks screened for contamination.",
+  "results": "On in-distribution evaluations, ZGCM-1.5-27B outperforms both Ornith-1.5-122B and Nex-N2.5-397B\u2026 The training tasks span software engineering, terminal operation, and scientific and professional workflows."
  },
  "e4bb745ee455ea17": {
   "approach": "",
@@ -117353,6 +118669,18 @@
   "problem": "sEMG Foundation Models aim to learn general purpose representations over diverse subjects and recording conditions that boost performance on a variety of downstream tasks. existing evaluations make it difficult to discern whether pretraining alone is sufficient to combat the cross-subject overfitting which makes machine learning on sEMG so challenging.",
   "results": "We conduct a systematic evaluation of three sEMG foundation models across three gesture classification datasets under both intra-session and inter-subject splits, using three fine-tuning strategies designed to isolate the contribution\u2026"
  },
+ "e63a11052d3a8b6f": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Typed-decision models such as JEV return scores for a fixed set of candidate classes, so classification does not require parsing a generated answer. We evaluate released open- and closed-source decision models on 12 tabular classification datasets in a zero-shot setting.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "e6433ef78a603e7e": {
   "approach": "",
   "mode": "heuristic",
@@ -117741,6 +119069,18 @@
   "problem": "",
   "results": ""
  },
+ "e754c456b5790b46": {
+  "approach": "We present OmniDiMM, an any-to-any foundation model trained on diverse 3D including meshes, Gaussian splats, voxels, and NeRFs; 2D such as images; and 1D modalities like text. We develop tokenizers for diverse 3D modalities, such as triplanes of NeRF weights, UDFs, and 3DGS,\u2026",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "The physical world is spatially three-dimensional, yet existing large-scale multimodal models are often built mostly around 1D, 2D and 2.5D modalities. To move toward a more complete and actionable understanding of physical reality, methods that natively model and generate across 1D, 2D, and 3D modalities are desirable.",
+  "results": ""
+ },
  "e75943528b517dca": {
   "approach": "",
   "mode": "heuristic",
@@ -118018,6 +119358,18 @@
   "prior_work": "",
   "problem": "Scientific figures often encode quantitative results that are not readily available in machine-readable form, making accurate plot digitization important for verifying and reusing published findings. Yet it remains unclear how accurately current models recover plotted values from real scientific figures, as existing benchmarks rely largely on synthetic charts or cover only a limited range of chart types.",
   "results": "PlotGround maps figures to source\u2026"
+ },
+ "e7f7124ba8e2d634": {
+  "approach": "We present SiliconCoder, a 27B code LLM for semiconductor engineering that improves domain coding ability through a knowledge-tree-driven data flywheel and two-stage training. The flywheel maps industrial workflow stages to software packages and organizes each package's functions into a knowledge tree.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Large language models (LLMs) are adept at generating general-purpose code but struggle in semiconductor engineering, where programs must follow the interfaces and conventions of specific industrial software, and such code is scarce in general training data.",
+  "results": "Model performance on held-out\u2026"
  },
  "e7f9ce2093084372": {
   "approach": "",
@@ -118599,6 +119951,16 @@
   "problem": "Robot navigation in dynamic, human-centered environments requires socially-compliant decisions grounded in robust scene understanding. it remains unclear whether VLMs can accurately understand complex social navigation scenes (e.g., inferring the spatial-temporal relations among agents and human intentions), which is essential for safe and socially\u2026",
   "results": ""
  },
+ "e8ff0597ab80736a": {
+  "approach": "Building on this finding, we propose RecolorFlow, the first training-free and inversion-free method for real\u2026",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [],
+  "overview": "",
+  "prior_work": "Training-free differential editing methods like FlowEdit can achieve more complete color changes in high-noise regime, but struggle to preserve consistency with the source image. To address this challenge, we reinterpret differential editing methods as target generation with an implicit source correction, revealing its role in preserving source image details.",
+  "problem": "Recoloring real images requires effective color changes while preserving object structure, texture, and material appearance.",
+  "results": ""
+ },
  "e8ff9c33d6882afe": {
   "approach": "To model this dependence, we introduce PathFM, a trajectory-based forecasting model that uses flow matching to generate complete future paths.",
   "mode": "heuristic",
@@ -119097,6 +120459,18 @@
   "problem": "",
   "results": ""
  },
+ "ea33bc4245759249": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Tunnel specifications contain dense technical knowledge governing infrastructure design and maintenance, yet this knowledge remains largely trapped in unstructured text. Knowledge graphs can organize such regulatory content into a structured, queryable form, but their construction hinges on accurate entity extraction from highly specialized documents.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "ea3b7d1e957499d5": {
   "approach": "",
   "mode": "heuristic",
@@ -119173,6 +120547,18 @@
    "short feed blurb, not a structured abstract"
   ],
   "overview": "Large language model (LLM) agents in governed organizations must let the persona (instructions, tone, self-presentation) evolve freely, while keeping execution (stateful, audited work) traceable. A single trust domain does not satisfy both cheaply.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
+ "ea513b70caf03a14": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Single-particle cryo-EM reconstructs 3D macromolecular structures from noisy 2D projection images. Homogeneous and heterogeneous reconstruction are conventionally treated as separate problems, each addressed by specialized models.",
   "prior_work": "",
   "problem": "",
   "results": ""
@@ -119788,6 +121174,18 @@
   "prior_work": "",
   "problem": "Model intelligence and fast response jointly shape the quality of interaction with speech language models, yet remain difficult to achieve together.",
   "results": "Explicit chain-of-thought (CoT) improves reasoning and audio understanding, but generating intermediate reasoning tokens delays responses. Latent reasoning can reduce this overhead, yet existing methods often trail CoT and remain limited by single-path supervision and reasoning budgets that do not adapt to problem difficulty."
+ },
+ "ebed5e0623b6e07e": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Let $E_1,E_2$ be elliptic curves over $\\mathbb{Q}$. We show that the rank-zero density form of Goldfeld's conjecture implies simultaneous non-vanishing of $L(E_1^{(d)},1)$ and $L(E_2^{(d)},1)$ for almost all quadratic twists at which both root numbers are $+1$, provided that one such twist exists.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
  },
  "ebefb0e14debd062": {
   "approach": "",
@@ -124495,6 +125893,18 @@
   "problem": "We study the classical apple-tasting setting, a partial feedback model in which the learner observes the true label only when it predicts $1$. We study the self-directed setting, in which the learner can adaptively choose the order of the points it predicts on.",
   "results": "In the realizable setting, we establish a tetrachotomy on the expected minimax number of mistakes made by any learner. Depending on the VC dimension, the $\\emptyset$-centered star number, and the\u2026"
  },
+ "f4636d27eb6eec93": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Repeated monitoring of stationary factory equipment requires turning natural-language requests into reusable multi-camera observation configurations and reliably revisiting selected views. We select targets during initial commissioning with a frozen on-device image-text model, then revisit stored configurations without repeated semantic inference.",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "f468ee51a7799285": {
   "approach": "To save labeling cost without losing much performance, in this paper, we present a pipeline that can utilize economical bounding box labels and accurate pixel-wise labels in a hybrid way. we design two\u2026",
   "mode": "heuristic",
@@ -127261,6 +128671,18 @@
   "problem": "",
   "results": ""
  },
+ "faaa569e21f8738b": {
+  "approach": "",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "short feed blurb, not a structured abstract"
+  ],
+  "overview": "Retrieval-augmented generation helps large language models (LLMs) on some questions and hurts them on others, and it is rarely clear in advance which. We propose deciding whether to admit a passage by its marginal utility: whether it moves the answer (influence) and whether the moved answer should be trusted (reliability).",
+  "prior_work": "",
+  "problem": "",
+  "results": ""
+ },
  "faab64f4768ba7f5": {
   "approach": "",
   "mode": "heuristic",
@@ -128207,6 +129629,18 @@
   "problem": "A general-purpose Vision-Language Model (VLM) has surpassed expert vision models in many domains such as object detection and video recognition. point correspondence is known to be challenging for VLMs since it goes beyond object-level recognition: it requires pixel-level localization of the same physical surface point across observations, even when appearance changes or the point disappears and later reappears.",
   "results": ""
  },
+ "fcb5be1ed2108145": {
+  "approach": "In this paper, we present Solly, the first AI agent to achieve elite human play in Liar's Poker, a game characterized by continuous multi-player engagement, independent hand distributions, and a unique\u2026 While recent breakthroughs have matched elite human play at no-limit Texas hold'em (NLTH), the multi-player dynamics are subdued: most hands converge to only two players engaged through multiple rounds of bidding.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "AI researchers have long focused on poker-like games as a testbed for environments characterized by multi-player dynamics, imperfect information, and reasoning under uncertainty.",
+  "results": ""
+ },
  "fcb7f7b6366fd629": {
   "approach": "",
   "mode": "heuristic",
@@ -128488,6 +129922,18 @@
   "prior_work": "",
   "problem": "Large language models are increasingly used as judges to reduce reliance on costly human evaluation, yet their scores can systematically disagree with human judgments. We ask whether responses to an explicitly imposed evaluative bias can help correct a judge's implicit scoring biases.",
   "results": "A local sensitivity model motivates representing these responses as a surrogate Jacobian. Ridge regression on human\u2026"
+ },
+ "fd2f463ad9f0a86f": {
+  "approach": "To address these issues, we introduce ViPFixer.\u2026 At an abrupt viewpoint change (a view shift), (i) the video VAE compresses pre- and post-transition frames into a single shared latent and (ii) the 3D RoPE associates the previous latent frame with the closest reference, biasing the model toward image replication.",
+  "mode": "heuristic",
+  "next_steps": "",
+  "notes": [
+   "abstract doesn't compare to prior work"
+  ],
+  "overview": "",
+  "prior_work": "",
+  "problem": "Video diffusion models are a leading tool for fixing 3D scene renderings, thus turning a damaged render into a clean, temporally coherent video along a camera path.",
+  "results": "We show that the very temporal prior that ensures these fixers' coherence also renders them unreliable as 3D generators."
  },
  "fd2fe5e050cf6787": {
   "approach": "",
