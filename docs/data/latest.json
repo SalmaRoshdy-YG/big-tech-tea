@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T19:05:08+00:00",
+ "generated": "2026-12-24T01:33:01+00:00",
  "labs": [
   {
    "slug": "openai",
@@ -437,41 +437,6 @@
    }
   },
   {
-   "uid": "48726dc5ac0342eb",
-   "source": "arxiv-cs-ai",
-   "org": "arXiv cs.AI",
-   "content": "paper",
-   "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
-   "url": "https://arxiv.org/abs/2612.37731v1",
-   "summary": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x, yet finds fewer distinct valid bugs than standalone Claude Code because validity collapses from 68% to 22%. We show that this paradox arises because expensive LLMs write new generators dynamically while CPU execution remains an essential physical check whose feedback is sparse, delayed, and\u2026",
-   "published": "2026-12-22T18:56:53+00:00",
-   "authors": [
-    "Zhiyang Chen",
-    "Fan Long",
-    "Zhendong Su"
-   ],
-   "tags": [
-    "cs.PL",
-    "cs.AI",
-    "cs.CR",
-    "cs.SE",
-    "arxiv",
-    "ai"
-   ],
-   "brief": {
-    "overview": "",
-    "problem": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. We show that this paradox arises because expensive LLMs write new generators dynamically while CPU execution remains an essential physical check whose feedback is sparse, delayed, and\u2026",
-    "prior_work": "",
-    "approach": "",
-    "results": "Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x, yet finds fewer distinct valid bugs than standalone Claude Code because validity collapses from 68% to 22%.",
-    "next_steps": "",
-    "mode": "heuristic",
-    "notes": [
-     "abstract doesn't compare to prior work"
-    ]
-   }
-  },
-  {
    "uid": "58478417a8d73d3c",
    "source": "arxiv-cs-cl",
    "org": "arXiv cs.CL",
@@ -883,38 +848,6 @@
    }
   },
   {
-   "uid": "61fac205e50eb324",
-   "source": "arxiv-cs-ai",
-   "org": "arXiv cs.AI",
-   "content": "paper",
-   "title": "Arguing about Responsibility: Defeasible Responsibility Attribution in Probabilistic Multiagent Systems with Imperfect Information",
-   "url": "https://arxiv.org/abs/2612.37674v1",
-   "summary": "Responsibility attribution in probabilistic multi-agent systems is not purely causal: two agents may contribute equally to an undesirable outcome, yet deserve different responsibility verdicts because they had different information. We study responsibility in concurrent stochastic games with imperfect information, augmented with records of agents' perceptions. We separate causal contribution, measured by a Shapley-style counterfactual measure applied to policies and to individual acts on a realised run, from blameworthiness, determined defeasibly by an external adjudicator. The adjudicator\u2026",
-   "published": "2026-12-22T18:36:09+00:00",
-   "authors": [
-    "Chunyan Mu",
-    "Muhammad Najib",
-    "Nir Oren"
-   ],
-   "tags": [
-    "cs.AI",
-    "arxiv",
-    "ai"
-   ],
-   "brief": {
-    "overview": "Responsibility attribution in probabilistic multi-agent systems is not purely causal: two agents may contribute equally to an undesirable outcome, yet deserve different responsibility verdicts because they had different information. We study responsibility in concurrent stochastic games with imperfect information, augmented with records of agents' perceptions.",
-    "problem": "",
-    "prior_work": "",
-    "approach": "",
-    "results": "",
-    "next_steps": "",
-    "mode": "heuristic",
-    "notes": [
-     "short feed blurb, not a structured abstract"
-    ]
-   }
-  },
-  {
    "uid": "fe07ebb90e3b29a9",
    "source": "arxiv-fair",
    "org": "Meta FAIR",
@@ -1087,76 +1020,6 @@
     "mode": "heuristic",
     "notes": [
      "abstract doesn't compare to prior work"
-    ]
-   }
-  },
-  {
-   "uid": "f4efe4a9a0d7d849",
-   "source": "arxiv-cs-ai",
-   "org": "arXiv cs.AI",
-   "content": "paper",
-   "title": "About Them, Without Them: Understanding Third-Party Privacy in LLM-Based Conversational Agents",
-   "url": "https://arxiv.org/abs/2612.37647v1",
-   "summary": "Interactions with conversational agents (CAs) built on large language models often reference people who did not submit the request and may not know the interaction took place. We call these people conversational third parties (CTPs). To enable the systematic study of how and why CTPs are referenced in messages to CAs, we introduce DRIP, a taxonomy that categorises CTP-related messages along four dimensions: Domain (the social context of the request, e.g., legal or financial), Referent (the kind of CTP discussed, e.g., named other), Identifiability (how readily the CTP can be identified,\u2026",
-   "published": "2026-12-22T18:20:12+00:00",
-   "authors": [
-    "Dimitri Staufer",
-    "Meira Gilbert",
-    "Mareike Lisker",
-    "Hadi Asghari",
-    "Bettina Berendt",
-    "Kirsten Morehouse"
-   ],
-   "tags": [
-    "cs.CY",
-    "cs.AI",
-    "cs.CR",
-    "cs.HC",
-    "arxiv",
-    "ai"
-   ],
-   "brief": {
-    "overview": "Interactions with conversational agents (CAs) built on large language models often reference people who did not submit the request and may not know the interaction took place. We call these people conversational third parties (CTPs).",
-    "problem": "",
-    "prior_work": "",
-    "approach": "",
-    "results": "",
-    "next_steps": "",
-    "mode": "heuristic",
-    "notes": [
-     "short feed blurb, not a structured abstract"
-    ]
-   }
-  },
-  {
-   "uid": "5cee761aeb8cc7ce",
-   "source": "arxiv-cs-ai",
-   "org": "arXiv cs.AI",
-   "content": "paper",
-   "title": "ReSyst: Model-Agnostic Systematic Coded Inference with Generalized Reed-Solomon Decoding",
-   "url": "https://arxiv.org/abs/2612.37644v1",
-   "summary": "Prediction serving systems must return timely, accurate predictions, although workers may straggle or return erroneous predictions from hardware faults or malicious behavior. Replication tolerates $S$ stragglers and $E$ such Byzantine workers with $S+2E+1$ copies of each of $K$ queries. Coded inference saves workers by sending query combinations, but for nonlinear models, the prediction on a combination can differ from the same combination of predictions. Two approaches address this coding mismatch. Learned parity models (ParM) approximate these combinations but must be trained per deployed\u2026",
-   "published": "2026-12-22T18:19:18+00:00",
-   "authors": [
-    "Ramy E. Ali"
-   ],
-   "tags": [
-    "cs.IT",
-    "cs.AI",
-    "cs.DC",
-    "arxiv",
-    "ai"
-   ],
-   "brief": {
-    "overview": "Prediction serving systems must return timely, accurate predictions, although workers may straggle or return erroneous predictions from hardware faults or malicious behavior. Replication tolerates $S$ stragglers and $E$ such Byzantine workers with $S+2E+1$ copies of each of $K$ queries.",
-    "problem": "",
-    "prior_work": "",
-    "approach": "",
-    "results": "",
-    "next_steps": "",
-    "mode": "heuristic",
-    "notes": [
-     "short feed blurb, not a structured abstract"
     ]
    }
   },
@@ -1437,98 +1300,6 @@
    }
   },
   {
-   "uid": "7ff429d6b0431d68",
-   "source": "arxiv-cs-ai",
-   "org": "arXiv cs.AI",
-   "content": "paper",
-   "title": "DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?",
-   "url": "https://arxiv.org/abs/2612.37611v1",
-   "summary": "We introduce DeepSWE-Pro, a long-horizon software engineering benchmark that extends DeepSWE with more demanding repository-level tasks centered on interdependent requirements. It comprises 227 original tasks across 94 repositories and 22 programming languages. We study how coding agents' ability to satisfy these requirements varies with engineering demands and task structure, and which requirements remain unmet even when agents pass most functional checks. Our iterative pipeline combines automated generation, human review, and execution-based validation. Each task includes an original\u2026",
-   "published": "2026-12-22T18:06:18+00:00",
-   "authors": [
-    "Yuanyi Wang",
-    "Xuhuan Li",
-    "Pengkai Wang",
-    "Yifan Yang",
-    "Botao Yang",
-    "Xijun Xiang",
-    "Congkai Xie",
-    "Fangwei Zuo",
-    "Guanghao Zhu",
-    "Jingwei Shi",
-    "Jingyi Li",
-    "Pengxiang Li",
-    "Qi Zhou",
-    "Songmiao Wang",
-    "Su Lu",
-    "Yanggan Gu",
-    "Yuhang Liu",
-    "Yuyang Cheng",
-    "Zeyu Liu",
-    "Zhen Hu",
-    "Zhen Li",
-    "Zheng Liu",
-    "Zhenquan Yao",
-    "Zhitian Hou",
-    "Jianmin Wu",
-    "Hongxia Yang\u2020"
-   ],
-   "tags": [
-    "cs.SE",
-    "cs.AI",
-    "arxiv",
-    "ai"
-   ],
-   "brief": {
-    "overview": "",
-    "problem": "We study how coding agents' ability to satisfy these requirements varies with engineering demands and task structure, and which requirements remain unmet even when agents pass most functional checks. It comprises 227 original tasks across 94 repositories and 22 programming languages.",
-    "prior_work": "",
-    "approach": "We introduce DeepSWE-Pro, a long-horizon software engineering benchmark that extends DeepSWE with more demanding repository-level tasks centered on interdependent requirements.",
-    "results": "Our iterative pipeline combines automated generation, human review, and execution-based validation. Each task includes an original\u2026",
-    "next_steps": "",
-    "mode": "heuristic",
-    "notes": [
-     "abstract doesn't compare to prior work"
-    ]
-   }
-  },
-  {
-   "uid": "14954d4097ba5af6",
-   "source": "arxiv-cs-ai",
-   "org": "arXiv cs.AI",
-   "content": "paper",
-   "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
-   "url": "https://arxiv.org/abs/2612.37610v1",
-   "summary": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction. We define Instruction Success Rate (Instr. SR), measuring whether the revised goal is achieved\u2026",
-   "published": "2026-12-22T18:05:51+00:00",
-   "authors": [
-    "Geyi Fan",
-    "Yuji Wang",
-    "Yi Su",
-    "Tong Zhang",
-    "Shilin Ma",
-    "Mu Lin",
-    "Peilang Zou",
-    "Yansong Tang"
-   ],
-   "tags": [
-    "cs.RO",
-    "cs.AI",
-    "arxiv",
-    "ai"
-   ],
-   "brief": {
-    "overview": "",
-    "problem": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment.",
-    "prior_work": "Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints.",
-    "approach": "We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction.",
-    "results": "SR), measuring whether the revised goal is achieved\u2026 We define Instruction Success Rate (Instr.",
-    "next_steps": "",
-    "mode": "heuristic",
-    "notes": []
-   }
-  },
-  {
    "uid": "7e489db53112e9e5",
    "source": "arxiv-cs-cl",
    "org": "arXiv cs.CL",
@@ -1553,40 +1324,6 @@
    ],
    "brief": {
     "overview": "Multi-agent large language model (LLM) systems frequently process messages generated by other agents. When agents share a model, the sender's key-value (KV) cache can be transferred to avoid redundant prefilling, but the imported cache is context-dependent and may not match the receiver's context.",
-    "problem": "",
-    "prior_work": "",
-    "approach": "",
-    "results": "",
-    "next_steps": "",
-    "mode": "heuristic",
-    "notes": [
-     "short feed blurb, not a structured abstract"
-    ]
-   }
-  },
-  {
-   "uid": "ae20d24edbef035f",
-   "source": "arxiv-cs-ai",
-   "org": "arXiv cs.AI",
-   "content": "paper",
-   "title": "Learning from Partially Corrected Labels: A Framework for Human-in-the-Loop Data Curation with Statistical Guarantees",
-   "url": "https://arxiv.org/abs/2612.37605v1",
-   "summary": "Large language models rely heavily on high-quality data, making annotation and curation central to their development. As models become more capable, curation is increasingly shifting from labeling from scratch toward reviewing, correcting, or rejecting existing outputs. These workflows naturally produce before/after correction records, a structure largely overlooked in conventional learning from noisy labels. We formalize this setting as \\emph{Learning from Partially Corrected Labels} (PCL), where every instance has a potentially noisy label and a subset additionally reveals its correction.\u2026",
-   "published": "2026-12-22T18:00:21+00:00",
-   "authors": [
-    "Ren Yin",
-    "Katsuhiko Ishiguro",
-    "Masaharu Hirose",
-    "Keita Higuchi"
-   ],
-   "tags": [
-    "cs.AI",
-    "cs.HC",
-    "arxiv",
-    "ai"
-   ],
-   "brief": {
-    "overview": "Large language models rely heavily on high-quality data, making annotation and curation central to their development. As models become more capable, curation is increasingly shifting from labeling from scratch toward reviewing, correcting, or rejecting existing outputs.",
     "problem": "",
     "prior_work": "",
     "approach": "",
@@ -1907,37 +1644,6 @@
    }
   },
   {
-   "uid": "4dcfbdc9d052e4f3",
-   "source": "arxiv-cs-ai",
-   "org": "arXiv cs.AI",
-   "content": "paper",
-   "title": "Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model",
-   "url": "https://arxiv.org/abs/2612.37544v1",
-   "summary": "World models can plan towards goals a few steps away, but a goal far away requires knowing where to go over the whole distance and how to act along the way. Existing methods answer both by training additional models. We show that two components suffice. A diffusion planner, trained on observations without actions, proposes several paths to the goal, and a frozen world model turns them into actions through standard model predictive control. Combining the two is not trivial: the planner does not know the dynamics, and the actions can move the learned state in only a few directions at a time.\u2026",
-   "published": "2026-12-22T17:32:13+00:00",
-   "authors": [
-    "Ciem Cornelissen",
-    "David Vander Mijnsbrugge",
-    "Pieter Simoens"
-   ],
-   "tags": [
-    "cs.RO",
-    "cs.AI",
-    "arxiv",
-    "ai"
-   ],
-   "brief": {
-    "overview": "",
-    "problem": "World models can plan towards goals a few steps away, but a goal far away requires knowing where to go over the whole distance and how to act along the way.",
-    "prior_work": "Existing methods answer both by training additional models.",
-    "approach": "",
-    "results": "We show that two components suffice. A diffusion planner, trained on observations without actions, proposes several paths to the goal, and a frozen world model turns them into actions through standard model predictive control.",
-    "next_steps": "",
-    "mode": "heuristic",
-    "notes": []
-   }
-  },
-  {
    "uid": "86190ff627b94f8f",
    "source": "arxiv-cs-cl",
    "org": "arXiv cs.CL",
@@ -1973,45 +1679,6 @@
    }
   },
   {
-   "uid": "97e4543fac59e2b8",
-   "source": "arxiv-cs-ai",
-   "org": "arXiv cs.AI",
-   "content": "paper",
-   "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-   "url": "https://arxiv.org/abs/2612.37536v1",
-   "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A\u2026",
-   "published": "2026-12-22T17:26:59+00:00",
-   "authors": [
-    "Heng You",
-    "Jinyi Liu",
-    "Haoran Li",
-    "Yuanliang Zhu",
-    "Hao Wei",
-    "Xiaoyong Chen",
-    "Qiyu Wu",
-    "Dong Li",
-    "Yan Zheng",
-    "Jianye Hao"
-   ],
-   "tags": [
-    "cs.AI",
-    "arxiv",
-    "ai"
-   ],
-   "brief": {
-    "overview": "",
-    "problem": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost.",
-    "prior_work": "",
-    "approach": "We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories.",
-    "results": "",
-    "next_steps": "",
-    "mode": "heuristic",
-    "notes": [
-     "abstract doesn't compare to prior work"
-    ]
-   }
-  },
-  {
    "uid": "42127450824abe99",
    "source": "arxiv-cs-cv",
    "org": "arXiv cs.CV",
@@ -2043,39 +1710,6 @@
     "next_steps": "",
     "mode": "heuristic",
     "notes": []
-   }
-  },
-  {
-   "uid": "e04f79571e395039",
-   "source": "arxiv-cs-ai",
-   "org": "arXiv cs.AI",
-   "content": "paper",
-   "title": "A Goal-Driven Agentic AI Framework for Autonomous Partial Wave Analysis",
-   "url": "https://arxiv.org/abs/2612.37520v1",
-   "summary": "Partial wave analysis (PWA) is an essential tool in the study of hadron spectroscopy, enabling determinations of the quantum numbers, masses, widths, and couplings of hadron states by fitting coherent amplitude models to data. With increasing data statistics and model complexity, PWA becomes time-consuming and computationally demanding, posing a major challenge for conventional expert-driven analyses. We present \\texttt{Auto-PWA}, a goal-driven agentic AI framework in which a large language model (LLM) autonomously performs PWA through an iterative loop of model selection, fitting, and\u2026",
-   "published": "2026-12-22T17:20:34+00:00",
-   "authors": [
-    "Benhou Xiang",
-    "Shuangshi Fang",
-    "Beijiang Liu"
-   ],
-   "tags": [
-    "cs.AI",
-    "hep-ex",
-    "arxiv",
-    "ai"
-   ],
-   "brief": {
-    "overview": "",
-    "problem": "Partial wave analysis (PWA) is an essential tool in the study of hadron spectroscopy, enabling determinations of the quantum numbers, masses, widths, and couplings of hadron states by fitting coherent amplitude models to data. With increasing data statistics and model complexity, PWA becomes time-consuming and computationally demanding, posing a major challenge for conventional expert-driven analyses.",
-    "prior_work": "",
-    "approach": "We present \\texttt{Auto-PWA}, a goal-driven agentic AI framework in which a large language model (LLM) autonomously performs PWA through an iterative loop of model selection, fitting, and\u2026",
-    "results": "",
-    "next_steps": "",
-    "mode": "heuristic",
-    "notes": [
-     "abstract doesn't compare to prior work"
-    ]
    }
   },
   {
@@ -2387,38 +2021,6 @@
    }
   },
   {
-   "uid": "640cb12059c87e09",
-   "source": "arxiv-cs-ai",
-   "org": "arXiv cs.AI",
-   "content": "paper",
-   "title": "Nonmonotone Scaling of Best-of-N under Reward Misalignment",
-   "url": "https://arxiv.org/abs/2612.37479v1",
-   "summary": "Optimizing an imperfect proxy reward can lead to a decline in the true reward (i.e., reward hacking), or even lead to richer nonmonotonicities. We study this phenomenon in best-of-N selection, asking more generally how often expected true reward can change direction as the number of candidates N increases. We characterize the number of such turning points using the tail alignment between proxy quantile and true reward. Specifically, the number of sign changes in the tail alignment upper bounds the number of turning points, while sustained sign changes provide a lower bound on the number of\u2026",
-   "published": "2026-12-22T16:59:53+00:00",
-   "authors": [
-    "Ujval Misra",
-    "Nivasini Ananthakrishnan",
-    "Meena Jagadeesan"
-   ],
-   "tags": [
-    "cs.AI",
-    "arxiv",
-    "ai"
-   ],
-   "brief": {
-    "overview": "Optimizing an imperfect proxy reward can lead to a decline in the true reward (i.e., reward hacking), or even lead to richer nonmonotonicities. We study this phenomenon in best-of-N selection, asking more generally how often expected true reward can change direction as the number of candidates N increases.",
-    "problem": "",
-    "prior_work": "",
-    "approach": "",
-    "results": "",
-    "next_steps": "",
-    "mode": "heuristic",
-    "notes": [
-     "short feed blurb, not a structured abstract"
-    ]
-   }
-  },
-  {
    "uid": "46f22003f517a517",
    "source": "arxiv-cs-cv",
    "org": "arXiv cs.CV",
@@ -2452,38 +2054,6 @@
    }
   },
   {
-   "uid": "243b75e7e6416974",
-   "source": "arxiv-cs-ai",
-   "org": "arXiv cs.AI",
-   "content": "paper",
-   "title": "Conformal Packet Delay Budget Estimation for TSN-5G Networks",
-   "url": "https://arxiv.org/abs/2612.37468v1",
-   "summary": "Integrating 5G into Time-Sensitive Networking (TSN) requires the wireless network to expose a packet delay budget (PDB) for TSN schedule computation. A static PDB either over-provisions the schedule or fails to stay reliable as wireless conditions change. We formulate PDB estimation for a mobile TSN-5G endpoint as an epoch-updated quantile estimation problem and propose a conformal prediction based estimator. We show that a condition-agnostic conformal estimator provides only marginal coverage and under-covers after the channel condition changes, and propose a localized variant that\u2026",
-   "published": "2026-12-22T16:52:53+00:00",
-   "authors": [
-    "Gourav Prateek Sharma"
-   ],
-   "tags": [
-    "cs.NI",
-    "cs.AI",
-    "cs.ET",
-    "arxiv",
-    "ai"
-   ],
-   "brief": {
-    "overview": "",
-    "problem": "Integrating 5G into Time-Sensitive Networking (TSN) requires the wireless network to expose a packet delay budget (PDB) for TSN schedule computation. A static PDB either over-provisions the schedule or fails to stay reliable as wireless conditions change.",
-    "prior_work": "",
-    "approach": "We formulate PDB estimation for a mobile TSN-5G endpoint as an epoch-updated quantile estimation problem and propose a conformal prediction based estimator.",
-    "results": "We show that a condition-agnostic conformal estimator provides only marginal coverage and under-covers after the channel condition changes, and propose a localized variant that\u2026",
-    "next_steps": "",
-    "mode": "heuristic",
-    "notes": [
-     "abstract doesn't compare to prior work"
-    ]
-   }
-  },
-  {
    "uid": "3cf3fd9fae89fa3d",
    "source": "arxiv-cs-lg",
    "org": "arXiv cs.LG",
@@ -2512,69 +2082,6 @@
     "mode": "heuristic",
     "notes": [
      "abstract doesn't compare to prior work"
-    ]
-   }
-  },
-  {
-   "uid": "a6e34a0bca99c819",
-   "source": "arxiv-cs-ai",
-   "org": "arXiv cs.AI",
-   "content": "paper",
-   "title": "Lightspeed: Trustworthy Feedback for Agentic Improvement Loops, Tested on CUDA Kernel Optimization",
-   "url": "https://arxiv.org/abs/2612.37458v1",
-   "summary": "Agentic systems increasingly improve their own outputs, and in some cases their own code, by repeatedly proposing a change, evaluating it automatically, and keeping the better version. Such a loop can be no more reliable than its evaluator, because an optimizer capable of real progress is also capable of shifting its own measurement. We study this problem in CUDA kernel optimization, where the objective is physical, late gains amount to fractions of a percent, and spurious gains leave measurable traces. We present Lightspeed, an agentic kernel optimizer that treats the evaluator as part of\u2026",
-   "published": "2026-12-22T16:48:41+00:00",
-   "authors": [
-    "Sicheng Zhao"
-   ],
-   "tags": [
-    "cs.AI",
-    "cs.AR",
-    "arxiv",
-    "ai"
-   ],
-   "brief": {
-    "overview": "",
-    "problem": "Agentic systems increasingly improve their own outputs, and in some cases their own code, by repeatedly proposing a change, evaluating it automatically, and keeping the better version. Such a loop can be no more reliable than its evaluator, because an optimizer capable of real progress is also capable of shifting its own measurement.",
-    "prior_work": "",
-    "approach": "We present Lightspeed, an agentic kernel optimizer that treats the evaluator as part of\u2026",
-    "results": "We study this problem in CUDA kernel optimization, where the objective is physical, late gains amount to fractions of a percent, and spurious gains leave measurable traces.",
-    "next_steps": "",
-    "mode": "heuristic",
-    "notes": [
-     "abstract doesn't compare to prior work"
-    ]
-   }
-  },
-  {
-   "uid": "be765520dd22ebc4",
-   "source": "arxiv-cs-ai",
-   "org": "arXiv cs.AI",
-   "content": "paper",
-   "title": "Leveraging Anonymized Domain Specific Data To Improve Denoising in Spontaneous Speech",
-   "url": "https://arxiv.org/abs/2612.37452v1",
-   "summary": "Speech denoising is an active field of research with several data driven models being published in the recent years. Indeed, the field also has high commercial application as well with the increase in online communication in both professional and personal domains. Depending on the domain, the nature of the communication can be more emotive, with spontaneous shouts or laughter, or it could be more narrative as in a business meeting. While the state of the art in speech denoising has seen remarkable leaps in the last few years, the data used for training the models is usually narrative in\u2026",
-   "published": "2026-12-22T16:45:49+00:00",
-   "authors": [
-    "Pritish Chandna",
-    "Jordi Janer"
-   ],
-   "tags": [
-    "cs.SD",
-    "cs.AI",
-    "arxiv",
-    "ai"
-   ],
-   "brief": {
-    "overview": "Speech denoising is an active field of research with several data driven models being published in the recent years. Indeed, the field also has high commercial application as well with the increase in online communication in both professional and personal domains.",
-    "problem": "",
-    "prior_work": "",
-    "approach": "",
-    "results": "",
-    "next_steps": "",
-    "mode": "heuristic",
-    "notes": [
-     "short feed blurb, not a structured abstract"
     ]
    }
   },
@@ -2774,41 +2281,6 @@
    ],
    "brief": {
     "overview": "Professional image retouching is a sequential and reasoning-driven process. Photographers first analyze scene semantics, lighting structure, and depth cues to design a retouching plan, and then progressively apply global tone grading and mask-guided local corrections based on the evolving visual outcome.",
-    "problem": "",
-    "prior_work": "",
-    "approach": "",
-    "results": "",
-    "next_steps": "",
-    "mode": "heuristic",
-    "notes": [
-     "short feed blurb, not a structured abstract"
-    ]
-   }
-  },
-  {
-   "uid": "688d142c1d9ab4ff",
-   "source": "arxiv-cs-ai",
-   "org": "arXiv cs.AI",
-   "content": "paper",
-   "title": "This Decision Could Have Gone Either Way: Communicating Decision Stability in AI-Assisted Decision-Making",
-   "url": "https://arxiv.org/abs/2612.37433v1",
-   "summary": "Model multiplicity states that predictive models with similar performance can disagree on individual cases, meaning predictions depend on the selected model. To address this in AI-assisted decision-making, we evaluated three decision-support interfaces in a between-subjects study with 53 participants completing 16 simulated credit-risk assessments: a single-model baseline, an interface that adds decision stability, and one that additionally adds decision-path-stability. Decision stability summarizes agreement between a deployed model and similarly performing alternatives, while\u2026",
-   "published": "2026-12-22T16:35:05+00:00",
-   "authors": [
-    "Gilles Eerlings",
-    "Seppe Vandenberk",
-    "Sebe Vanbrabant",
-    "Gustavo Rovelo Ruiz",
-    "Kris Luyten"
-   ],
-   "tags": [
-    "cs.HC",
-    "cs.AI",
-    "arxiv",
-    "ai"
-   ],
-   "brief": {
-    "overview": "Model multiplicity states that predictive models with similar performance can disagree on individual cases, meaning predictions depend on the selected model. To address this in AI-assisted decision-making, we evaluated three decision-support interfaces in a between-subjects study with 53 participants completing 16 simulated credit-risk assessments: a single-model baseline, an interface that adds decision stability, and one that additionally adds decision-path-stability.",
     "problem": "",
     "prior_work": "",
     "approach": "",
@@ -3237,72 +2709,6 @@
    }
   },
   {
-   "uid": "3fb7d94178b60e5d",
-   "source": "arxiv-cs-ai",
-   "org": "arXiv cs.AI",
-   "content": "paper",
-   "title": "Info-Store: Multimodal Information Stores for Long Context Compression",
-   "url": "https://arxiv.org/abs/2612.37363v1",
-   "summary": "Long multimodal context compression enables the reuse of compact multimodal document representations across multiple queries, avoiding repeated full-context processing. However, existing methods, including trainable memories, often suffer substantial performance degradation compared to full-context processing. We propose info-store, a framework that decouples document knowledge retention from extraction. Document-specific soft-prompt memories are distilled through question-free self-study to preserve information independently of anticipated queries, while a lightweight adapter, pretrained\u2026",
-   "published": "2026-12-22T16:02:58+00:00",
-   "authors": [
-    "Anastasios Tsetsilas",
-    "Soroush Seifi",
-    "Rahaf Aljundi"
-   ],
-   "tags": [
-    "cs.AI",
-    "arxiv",
-    "ai"
-   ],
-   "brief": {
-    "overview": "",
-    "problem": "Long multimodal context compression enables the reuse of compact multimodal document representations across multiple queries, avoiding repeated full-context processing. existing methods, including trainable memories, often suffer substantial performance degradation compared to full-context processing.",
-    "prior_work": "",
-    "approach": "We propose info-store, a framework that decouples document knowledge retention from extraction.",
-    "results": "Document-specific soft-prompt memories are distilled through question-free self-study to preserve information independently of anticipated queries, while a lightweight adapter, pretrained\u2026",
-    "next_steps": "",
-    "mode": "heuristic",
-    "notes": [
-     "abstract doesn't compare to prior work"
-    ]
-   }
-  },
-  {
-   "uid": "8110165838918472",
-   "source": "arxiv-cs-ai",
-   "org": "arXiv cs.AI",
-   "content": "paper",
-   "title": "StateBundle: Cause-Centered Evidence Selection for Agentic Data-Center Operations",
-   "url": "https://arxiv.org/abs/2612.37361v1",
-   "summary": "Autonomous data-center operations require agents to interpret heterogeneous telemetry and manage faults that propagate across physical facilities and the IT stack. In modern operational environments, redundant and fragmented telemetry complicates reasoning while increasing context and computational costs. We propose StateBundle, a hierarchical, cause-centered evidence-selection method that constructs compact observation bundles for operational agents. StateBundle selects nonredundant evidence anchors and retrieves corroborating observations through contrastive cross-modal alignment,\u2026",
-   "published": "2026-12-22T16:02:45+00:00",
-   "authors": [
-    "Chen Zhao",
-    "Mengyuan Yu",
-    "Fan Yang",
-    "Ziren Gong",
-    "Daniele Bonacorsi"
-   ],
-   "tags": [
-    "cs.AI",
-    "arxiv",
-    "ai"
-   ],
-   "brief": {
-    "overview": "Autonomous data-center operations require agents to interpret heterogeneous telemetry and manage faults that propagate across physical facilities and the IT stack. In modern operational environments, redundant and fragmented telemetry complicates reasoning while increasing context and computational costs.",
-    "problem": "",
-    "prior_work": "",
-    "approach": "",
-    "results": "",
-    "next_steps": "",
-    "mode": "heuristic",
-    "notes": [
-     "short feed blurb, not a structured abstract"
-    ]
-   }
-  },
-  {
    "uid": "42986ca7bf65b985",
    "source": "google-research",
    "org": "Google Research",
@@ -3469,37 +2875,6 @@
     "notes": [
      "short feed blurb, not a structured abstract"
     ]
-   }
-  },
-  {
-   "uid": "a0cdde2d2315c4a5",
-   "source": "arxiv-cs-ai",
-   "org": "arXiv cs.AI",
-   "content": "paper",
-   "title": "Evolutionary-Potential-Aware Iterative Preference Learning for LLM-Based Automatic Heuristic Design",
-   "url": "https://arxiv.org/abs/2612.37335v1",
-   "summary": "Automatic Heuristic Design (AHD) uses large language models (LLMs) to construct heuristics for complex optimization problems. Existing LLM adaptation methods largely learn from the immediate performance of generated heuristics, overlooking the longer-term evolutionary potential revealed by their descendants. Search trees naturally preserve parent--descendant relationships and the outcomes of subsequent exploration, providing preference supervision. We propose an evolutionary-potential-aware iterative preference learning framework for LLM-based AHD that converts this information into\u2026",
-   "published": "2026-12-22T15:48:24+00:00",
-   "authors": [
-    "Jiawei Xu",
-    "Zhuo-Yong Huang",
-    "Feng-Feng Wei",
-    "Wei-Neng Chen"
-   ],
-   "tags": [
-    "cs.AI",
-    "arxiv",
-    "ai"
-   ],
-   "brief": {
-    "overview": "",
-    "problem": "Automatic Heuristic Design (AHD) uses large language models (LLMs) to construct heuristics for complex optimization problems.",
-    "prior_work": "Existing LLM adaptation methods largely learn from the immediate performance of generated heuristics, overlooking the longer-term evolutionary potential revealed by their descendants.",
-    "approach": "We propose an evolutionary-potential-aware iterative preference learning framework for LLM-based AHD that converts this information into\u2026 Search trees naturally preserve parent--descendant relationships and the outcomes of subsequent exploration, providing preference supervision.",
-    "results": "",
-    "next_steps": "",
-    "mode": "heuristic",
-    "notes": []
    }
   },
   {
@@ -3671,39 +3046,6 @@
    }
   },
   {
-   "uid": "c552c16c6bc5e02e",
-   "source": "arxiv-cs-ai",
-   "org": "arXiv cs.AI",
-   "content": "paper",
-   "title": "Self-Improving Skills from Failure: Learning to Recover, Remember, and Evolve",
-   "url": "https://arxiv.org/abs/2612.37318v1",
-   "summary": "Agent frameworks increasingly package procedural knowledge as reusable skills that agents select from a library and execute on demand. Yet even a correctly selected skill can be misapplied. A successful retry can reveal when to switch skills or how to apply the same skill more effectively. The final reward alone obscures this distinction. We introduce SPIRE (Skill and Policy Improvement from Recovery Experience), a framework that uses the same recovery experience to revise skills and train the agent's policy. SPIRE records reusable cases, refines skill descriptions after selection errors,\u2026",
-   "published": "2026-12-22T15:39:06+00:00",
-   "authors": [
-    "Wenhao Dong",
-    "Huashuo Lei",
-    "Yudi Zhang",
-    "Xiao-Ping Zhang"
-   ],
-   "tags": [
-    "cs.AI",
-    "arxiv",
-    "ai"
-   ],
-   "brief": {
-    "overview": "",
-    "problem": "Agent frameworks increasingly package procedural knowledge as reusable skills that agents select from a library and execute on demand. Yet even a correctly selected skill can be misapplied.",
-    "prior_work": "",
-    "approach": "A successful retry can reveal when to switch skills or how to apply the same skill more effectively. The final reward alone obscures this distinction.",
-    "results": "We introduce SPIRE (Skill and Policy Improvement from Recovery Experience), a framework that uses the same recovery experience to revise skills and train the agent's policy. SPIRE records reusable cases, refines skill descriptions after selection errors,\u2026",
-    "next_steps": "",
-    "mode": "heuristic",
-    "notes": [
-     "abstract doesn't compare to prior work"
-    ]
-   }
-  },
-  {
    "uid": "16274aeaa0cd5c2a",
    "source": "arxiv-cs-cv",
    "org": "arXiv cs.CV",
@@ -3735,39 +3077,6 @@
     "mode": "heuristic",
     "notes": [
      "short feed blurb, not a structured abstract"
-    ]
-   }
-  },
-  {
-   "uid": "71c26d0c18ec9190",
-   "source": "arxiv-cs-ai",
-   "org": "arXiv cs.AI",
-   "content": "paper",
-   "title": "Multi-BF: Multi-candidate Beyond-View Vectorized Map Generation",
-   "url": "https://arxiv.org/abs/2612.37314v1",
-   "summary": "Safe navigation for autonomous driving requires High Definition (HD) maps, representations of the environment that demand high human and data costs during their creation, maintenance and scalability. Recently, learning-based methods provide a less computationally expensive alternative, generating accurate maps through onboard sensor measurements. However, their predictions are restricted to the range of view of the platform, hindering long-range planning. We present Multi-BF, an autoregressive encoder-decoder framework that extends observed vectorized maps beyond the sensor field of view by\u2026",
-   "published": "2026-12-22T15:37:02+00:00",
-   "authors": [
-    "Clara Gomez",
-    "Alberto Jaenal",
-    "Jorge Villagra"
-   ],
-   "tags": [
-    "cs.RO",
-    "cs.AI",
-    "arxiv",
-    "ai"
-   ],
-   "brief": {
-    "overview": "",
-    "problem": "Safe navigation for autonomous driving requires High Definition (HD) maps, representations of the environment that demand high human and data costs during their creation, maintenance and scalability. Recently, learning-based methods provide a less computationally expensive alternative, generating accurate maps through onboard sensor measurements.",
-    "prior_work": "",
-    "approach": "We present Multi-BF, an autoregressive encoder-decoder framework that extends observed vectorized maps beyond the sensor field of view by\u2026",
-    "results": "",
-    "next_steps": "",
-    "mode": "heuristic",
-    "notes": [
-     "abstract doesn't compare to prior work"
     ]
    }
   },
@@ -3941,37 +3250,6 @@
     "next_steps": "",
     "mode": "heuristic",
     "notes": []
-   }
-  },
-  {
-   "uid": "5a4dc7161dcfcbf9",
-   "source": "arxiv-cs-ai",
-   "org": "arXiv cs.AI",
-   "content": "paper",
-   "title": "LLMs as Trustors: Trustworthiness Evaluation and Task Delegation in Large Language Models",
-   "url": "https://arxiv.org/abs/2612.37295v1",
-   "summary": "LLM-based agents increasingly act as trustors in hybrid multi-agent systems, delegating tasks to humans and other agents. According to the socio-cognitive model of trust, task delegation should depend on the trustee's competence and willingness, which form its trustworthiness, and on the adequacy of the context, which can affect delegation although it is not a characteristic of the trustee. We present two studies examining whether LLMs rely on these components when evaluating a trustee and when delegating a task, and whether they are also influenced by sociability, a social feature unrelated\u2026",
-   "published": "2026-12-22T15:31:12+00:00",
-   "authors": [
-    "Filippo Cantucci",
-    "Rino Falcone"
-   ],
-   "tags": [
-    "cs.AI",
-    "arxiv",
-    "ai"
-   ],
-   "brief": {
-    "overview": "LLM-based agents increasingly act as trustors in hybrid multi-agent systems, delegating tasks to humans and other agents. According to the socio-cognitive model of trust, task delegation should depend on the trustee's competence and willingness, which form its trustworthiness, and on the adequacy of the context, which can affect delegation although it is not a characteristic of the trustee.",
-    "problem": "",
-    "prior_work": "",
-    "approach": "",
-    "results": "",
-    "next_steps": "",
-    "mode": "heuristic",
-    "notes": [
-     "short feed blurb, not a structured abstract"
-    ]
    }
   },
   {
@@ -4178,6 +3456,744 @@
     "notes": [
      "short feed blurb, not a structured abstract"
     ]
+   }
+  },
+  {
+   "uid": "b81db80447d54f15",
+   "source": "arxiv-cs-lg",
+   "org": "arXiv cs.LG",
+   "content": "paper",
+   "title": "Beyond i.i.d. Streams: Exploiting Label Persistence in Test-Time Adaptation of Vision-Language Models",
+   "url": "https://arxiv.org/abs/2612.37250v1",
+   "summary": "Test-time adaptation (TTA) enables vision-language models such as CLIP to adapt to distribution shifts using unlabelled test images. Recent training-free adapters update their state after each image but are typically evaluated on i.i.d. streams, obtained by shuffling the test set. Test images need not arrive in a random order, and consecutive images can share a label, a property we call label persistence. To exploit this structure, we propose Persist, a lightweight Bayesian filter that models label persistence with a single scalar and operates on the posterior of a frozen VLM or online\u2026",
+   "published": "2026-12-22T15:11:48+00:00",
+   "authors": [
+    "Meghna P Ayyar",
+    "Jenny Benois-Pineau",
+    "Akka Zemmari"
+   ],
+   "tags": [
+    "cs.CV",
+    "cs.LG",
+    "arxiv",
+    "ml"
+   ],
+   "brief": {
+    "overview": "Test-time adaptation (TTA) enables vision-language models such as CLIP to adapt to distribution shifts using unlabelled test images. Recent training-free adapters update their state after each image but are typically evaluated on i.i.d. streams, obtained by shuffling the test set.",
+    "problem": "",
+    "prior_work": "",
+    "approach": "",
+    "results": "",
+    "next_steps": "",
+    "mode": "heuristic",
+    "notes": [
+     "short feed blurb, not a structured abstract"
+    ]
+   }
+  },
+  {
+   "uid": "f13a94177b19ba8f",
+   "source": "arxiv-cs-cv",
+   "org": "arXiv cs.CV",
+   "content": "paper",
+   "title": "What Do MRI Pixels Add to Vestibular Schwannoma Growth Prediction? Paired Tests of Image Content and Growth Labels",
+   "url": "https://arxiv.org/abs/2612.37247v1",
+   "summary": "A convolutional network can alter a growth forecast with blank inputs. What does MRI add? Given released vestibular schwannoma masks, we fitted separate models for UCSD (115 pretreatment intervals, 63 patients) and MC-RC2 (82 surveillance intervals, 36 patients). Earlier five-fold image model evaluations covered all 99 patients and 73 others later reserved for validation or testing and excluded here. For each growth definition we froze its geometry model, paired four corrections across 20 seeds and scored each fit under all four definitions. Blank crops preserved in-plane boundaries but lost\u2026",
+   "published": "2026-12-22T15:10:58+00:00",
+   "authors": [
+    "May Mei"
+   ],
+   "tags": [
+    "cs.CV",
+    "arxiv",
+    "vision"
+   ],
+   "brief": {
+    "overview": "A convolutional network can alter a growth forecast with blank inputs. Given released vestibular schwannoma masks, we fitted separate models for UCSD (115 pretreatment intervals, 63 patients) and MC-RC2 (82 surveillance intervals, 36 patients).",
+    "problem": "",
+    "prior_work": "",
+    "approach": "",
+    "results": "",
+    "next_steps": "",
+    "mode": "heuristic",
+    "notes": [
+     "short feed blurb, not a structured abstract"
+    ]
+   }
+  },
+  {
+   "uid": "2a9f2444e5836dc0",
+   "source": "arxiv-cs-lg",
+   "org": "arXiv cs.LG",
+   "content": "paper",
+   "title": "Theory-Improved Simulation-Based Inference: Calculate What You Can, Learn the Rest",
+   "url": "https://arxiv.org/abs/2612.37245v1",
+   "summary": "Simulation-based inference uses simulated experiments to determine which values of a model's parameters are consistent with measured data. A neural network may learn the combined effect of several physical processes and the detector response. Improving the calculation of one process can then require new simulations and retraining. We develop a theory-improved version of simulation-based inference (TI-SBI), where the physical quantities linking successive simulation stages guide what the model learns. We construct the likelihood by calculating how often a state occurs and learning the\u2026",
+   "published": "2026-12-22T15:10:34+00:00",
+   "authors": [
+    "Vishal Ngairangbam",
+    "Michael Spannowsky"
+   ],
+   "tags": [
+    "hep-ph",
+    "astro-ph.CO",
+    "cs.LG",
+    "hep-ex",
+    "physics.data-an",
+    "arxiv",
+    "ml"
+   ],
+   "brief": {
+    "overview": "",
+    "problem": "Simulation-based inference uses simulated experiments to determine which values of a model's parameters are consistent with measured data. A neural network may learn the combined effect of several physical processes and the detector response.",
+    "prior_work": "",
+    "approach": "",
+    "results": "Improving the calculation of one process can then require new simulations and retraining. We develop a theory-improved version of simulation-based inference (TI-SBI), where the physical quantities linking successive simulation stages guide what the model learns.",
+    "next_steps": "",
+    "mode": "heuristic",
+    "notes": [
+     "abstract doesn't compare to prior work"
+    ]
+   }
+  },
+  {
+   "uid": "83932c992bee2b45",
+   "source": "arxiv-cs-lg",
+   "org": "arXiv cs.LG",
+   "content": "paper",
+   "title": "Exploring Simple Emergent Intelligence through Organic Learning",
+   "url": "https://arxiv.org/abs/2612.37237v1",
+   "summary": "The strongest AI models today use paradigms which result in optimized performances for a narrow scope, which hinders the potential of real world robotic applications, but real brains can achieve a wider scope of tasks with biological architectures. We explore if this concept of emergent biological capabilities is what allows an architecture to improve generalization and at what scale can we expect hints of emergence. We built a learner from the parts of a simple nervous system with a focus on the hearing and vision architecture of primitive species, simulated as a simple static robot head,\u2026",
+   "published": "2026-12-22T15:06:43+00:00",
+   "authors": [
+    "Kristofher Sergio Mu\u00f1oz Rojas",
+    "Sergio Francisco Aguilera Marinovic",
+    "Enrique Antonio Lorca Ponce"
+   ],
+   "tags": [
+    "cs.RO",
+    "cs.LG",
+    "cs.NE",
+    "arxiv",
+    "ml"
+   ],
+   "brief": {
+    "overview": "The strongest AI models today use paradigms which result in optimized performances for a narrow scope, which hinders the potential of real world robotic applications, but real brains can achieve a wider scope of tasks with biological architectures. We explore if this concept of emergent biological capabilities is what allows an architecture to improve generalization and at what scale can we expect hints of emergence.",
+    "problem": "",
+    "prior_work": "",
+    "approach": "",
+    "results": "",
+    "next_steps": "",
+    "mode": "heuristic",
+    "notes": [
+     "short feed blurb, not a structured abstract"
+    ]
+   }
+  },
+  {
+   "uid": "2d005495679861e0",
+   "source": "arxiv-cs-cv",
+   "org": "arXiv cs.CV",
+   "content": "paper",
+   "title": "Diagnosing Target Preservation for Reliable MLLM-Based Referring Video Object Segmentation",
+   "url": "https://arxiv.org/abs/2612.37236v1",
+   "summary": "Referring video object segmentation requires identifying a language-specified target and preserving its identity throughout a video. However, mean segmentation accuracy alone provides limited insight into system reliability and the sources of failure. In this work, we investigate target preservation in a multimodal large language model-based pipeline by tracing frame-level proposals, reference masks, and propagated predictions. We find that reference errors often originate before mask generation, even when the target is visible in the selected frame, and that propagation failures can persist\u2026",
+   "published": "2026-12-22T15:05:02+00:00",
+   "authors": [
+    "Jiyuan Xu",
+    "Jiahao Nie",
+    "Shuai Chen",
+    "Shuting He"
+   ],
+   "tags": [
+    "cs.CV",
+    "arxiv",
+    "vision"
+   ],
+   "brief": {
+    "overview": "",
+    "problem": "Referring video object segmentation requires identifying a language-specified target and preserving its identity throughout a video. mean segmentation accuracy alone provides limited insight into system reliability and the sources of failure.",
+    "prior_work": "",
+    "approach": "In this work, we investigate target preservation in a multimodal large language model-based pipeline by tracing frame-level proposals, reference masks, and propagated predictions.",
+    "results": "We find that reference errors often originate before mask generation, even when the target is visible in the selected frame, and that propagation failures can persist\u2026",
+    "next_steps": "",
+    "mode": "heuristic",
+    "notes": [
+     "abstract doesn't compare to prior work"
+    ]
+   }
+  },
+  {
+   "uid": "f2dc800e46719f9c",
+   "source": "arxiv-cs-lg",
+   "org": "arXiv cs.LG",
+   "content": "paper",
+   "title": "A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery",
+   "url": "https://arxiv.org/abs/2612.37229v1",
+   "summary": "We present BARK (Barlow Alignment and Rank Regularization for Joint Kinematics), a recurrent locomotion policy for TinyDog, a 12-degree-of-freedom quadruped that uses joint position feedback from encoders as its only source of measured robot state. We call the capability it targets kinematic instinct: inferring foot contact, body attitude, and ground height from joint-motion history without inertial, force, or exteroceptive sensing. During training, two privileged teachers distill kinematic instinct into representations of interaction history and local terrain. A Gated Recovery Residual\u2026",
+   "published": "2026-12-22T14:59:40+00:00",
+   "authors": [
+    "Jordan Dowdy",
+    "Nicolas Kosanovic",
+    "Jean Chagas Vaz"
+   ],
+   "tags": [
+    "cs.RO",
+    "cs.LG",
+    "eess.SY",
+    "arxiv",
+    "ml"
+   ],
+   "brief": {
+    "overview": "We present BARK (Barlow Alignment and Rank Regularization for Joint Kinematics), a recurrent locomotion policy for TinyDog, a 12-degree-of-freedom quadruped that uses joint position feedback from encoders as its only source of measured robot state. We call the capability it targets kinematic instinct: inferring foot contact, body attitude, and ground height from joint-motion history without inertial, force, or exteroceptive sensing.",
+    "problem": "",
+    "prior_work": "",
+    "approach": "",
+    "results": "",
+    "next_steps": "",
+    "mode": "heuristic",
+    "notes": [
+     "short feed blurb, not a structured abstract"
+    ]
+   }
+  },
+  {
+   "uid": "8b36f9cc80dd8133",
+   "source": "arxiv-cs-cv",
+   "org": "arXiv cs.CV",
+   "content": "paper",
+   "title": "vFedBench: An Auditable Manipulation-Resistant Leaderboard for Image-to-Video Models",
+   "url": "https://arxiv.org/abs/2612.37224v1",
+   "summary": "Image-to-video generation is now a commercial product category, yet the leaderboards that rank these models remain easy to game and hard to interpret: public prompt suites leak into training data, and centralized human arenas can be cherry-picked or quietly steered. We introduce vFedBench, a federated, auditable image-to-video benchmark, in which independent institutions generate private test items from a shared seeded prompt template, collect blind pairwise votes alongside an eight-item failure checklist covering prompt following, consistency, stability, and physical plausibility, and\u2026",
+   "published": "2026-12-22T14:57:31+00:00",
+   "authors": [
+    "Shashank Agnihotri",
+    "Jo\u00e3o Alves Ribeiro",
+    "Christian Nielsen-Garcia",
+    "Ada G\u00f6rg\u00fcn",
+    "Tong Liu",
+    "Mahmoud Al-Zaitoun",
+    "Jiahao Wang",
+    "Zaiqian Chen",
+    "Ruchika Gupta",
+    "Gerard de Melo",
+    "Marco Cipriano",
+    "Jonas Fischer",
+    "Umut Kaan Kavakl\u0131",
+    "Luchao Qi",
+    "Amr Ramadan Aly",
+    "Matthaeus Wolff",
+    "Mohammadreza Salehi",
+    "Kai Wittenmayer",
+    "Gengyuan Zhang",
+    "Mohamed Ashfaq Anwerdeen",
+    "Dhimitrios Duka",
+    "Yimu Wang",
+    "Yilun Liu",
+    "Emad Bahrami",
+    "Rita Torres Sousa",
+    "Andreea Iana",
+    "Lorena Stracke",
+    "Steffen Jung",
+    "Zerui Cheng",
+    "Janis Keuper",
+    "Micah Goldblum",
+    "Margret Keuper",
+    "Ruben Wolff"
+   ],
+   "tags": [
+    "cs.CV",
+    "arxiv",
+    "vision"
+   ],
+   "brief": {
+    "overview": "Image-to-video generation is now a commercial product category, yet the leaderboards that rank these models remain easy to game and hard to interpret: public prompt suites leak into training data, and centralized human arenas can be cherry-picked or quietly steered. We introduce vFedBench, a federated, auditable image-to-video benchmark, in which independent institutions generate private test items from a shared seeded prompt template, collect blind pairwise votes alongside an eight-item failure checklist covering prompt following, consistency, stability, and physical plausibility, and\u2026",
+    "problem": "",
+    "prior_work": "",
+    "approach": "",
+    "results": "",
+    "next_steps": "",
+    "mode": "heuristic",
+    "notes": [
+     "short feed blurb, not a structured abstract"
+    ]
+   }
+  },
+  {
+   "uid": "a748d2a371e48d91",
+   "source": "arxiv-cs-cv",
+   "org": "arXiv cs.CV",
+   "content": "paper",
+   "title": "InfoGainVLA: Maximizing Visual Information Gain through Action Guided Multi-View Sparsification",
+   "url": "https://arxiv.org/abs/2612.37219v1",
+   "summary": "Vision-language-action (VLA) models have been widely adopted for robotic manipulation, yet processing large numbers of visual tokens incurs substantial computational overhead. Visual token pruning offers a promising approach to improving inference efficiency. \\rev{Beyond reducing token count, efficient VLA inference requires maximizing information gain for action prediction under constrained visual token budgets.} In this paper, we introduce InfoGainVLA, an action guided multi-view sparsification framework that adaptively exploits visual information across camera views. With the VLA backbone\u2026",
+   "published": "2026-12-22T14:56:00+00:00",
+   "authors": [
+    "Wei Yao",
+    "Jing Xia",
+    "Ziwei Wang",
+    "Chuyao Wang",
+    "Shiyan Hu"
+   ],
+   "tags": [
+    "cs.CV",
+    "cs.AI",
+    "arxiv",
+    "vision"
+   ],
+   "brief": {
+    "overview": "Vision-language-action (VLA) models have been widely adopted for robotic manipulation, yet processing large numbers of visual tokens incurs substantial computational overhead. Visual token pruning offers a promising approach to improving inference efficiency. \\rev{Beyond reducing token count, efficient VLA inference requires maximizing information gain for action prediction under constrained visual token budgets.} In this paper, we introduce InfoGainVLA, an action guided multi-view sparsification framework that adaptively exploits visual information across camera views.",
+    "problem": "",
+    "prior_work": "",
+    "approach": "",
+    "results": "",
+    "next_steps": "",
+    "mode": "heuristic",
+    "notes": [
+     "short feed blurb, not a structured abstract"
+    ]
+   }
+  },
+  {
+   "uid": "8251cf7ee3122921",
+   "source": "arxiv-cs-cv",
+   "org": "arXiv cs.CV",
+   "content": "paper",
+   "title": "CER: Generative Referring Expression Grounding as Compositional Evidence-Guided Ranking",
+   "url": "https://arxiv.org/abs/2612.37216v1",
+   "summary": "Referring expression comprehension localizes the image region that jointly satisfies a natural-language description. Existing proposal-based visual grounding methods typically feed the complete expression together with all candidate regions into a vision-language model and compress each candidate into a single matching score. When the expression contains multiple interdependent conditions, however, these conditions compete within a single forward decision: the model may base its prediction on only a few salient cues without explicitly verifying the remaining conditions. We term this issue\u2026",
+   "published": "2026-12-22T14:52:46+00:00",
+   "authors": [
+    "Jiaqi Wu",
+    "Jianhua Liu",
+    "Kangqing Shen",
+    "Lixu Wang",
+    "Chengxi Hu",
+    "Liming Wu",
+    "Jing Liu"
+   ],
+   "tags": [
+    "cs.CV",
+    "cs.AI",
+    "arxiv",
+    "vision"
+   ],
+   "brief": {
+    "overview": "",
+    "problem": "Referring expression comprehension localizes the image region that jointly satisfies a natural-language description. When the expression contains multiple interdependent conditions, however, these conditions compete within a single forward decision: the model may base its prediction on only a few salient cues without explicitly verifying the remaining conditions.",
+    "prior_work": "Existing proposal-based visual grounding methods typically feed the complete expression together with all candidate regions into a vision-language model and compress each candidate into a single matching score.",
+    "approach": "",
+    "results": "",
+    "next_steps": "",
+    "mode": "heuristic",
+    "notes": []
+   }
+  },
+  {
+   "uid": "bc1ee74d445af5f7",
+   "source": "arxiv-cs-lg",
+   "org": "arXiv cs.LG",
+   "content": "paper",
+   "title": "What Transformer FFNs Never See: Theory, Diagnosis, and Lightweight Remediation",
+   "url": "https://arxiv.org/abs/2612.37213v1",
+   "summary": "In Transformer attention, distinct weight vectors can yield the same aggregated representation. When the value matrix has rank at most n-2, routes with different dominant source tokens collide on a positive-measure set, a condition met by over 97% of BERT-Base attention heads. The feed-forward layer then receives identical inputs and must produce identical outputs, which limits computation that depends on the attention source, including multi-hop reasoning, attribution, and retrieval. Depth, width, and data cannot compensate, because the routing weights are discarded before that layer. We\u2026",
+   "published": "2026-12-22T14:51:21+00:00",
+   "authors": [
+    "Tinghe Zhang",
+    "Yucheng Xiao",
+    "Alex Lamb"
+   ],
+   "tags": [
+    "cs.LG",
+    "arxiv",
+    "ml"
+   ],
+   "brief": {
+    "overview": "In Transformer attention, distinct weight vectors can yield the same aggregated representation. When the value matrix has rank at most n-2, routes with different dominant source tokens collide on a positive-measure set, a condition met by over 97% of BERT-Base attention heads.",
+    "problem": "",
+    "prior_work": "",
+    "approach": "",
+    "results": "",
+    "next_steps": "",
+    "mode": "heuristic",
+    "notes": [
+     "short feed blurb, not a structured abstract"
+    ]
+   }
+  },
+  {
+   "uid": "94faf53dce860d3f",
+   "source": "arxiv-cs-lg",
+   "org": "arXiv cs.LG",
+   "content": "paper",
+   "title": "When World Models Stall: Execution-Conditioned Planning in Latent Space",
+   "url": "https://arxiv.org/abs/2612.37206v1",
+   "summary": "Latent world models can plan directly from image goals, yet their objective remains Markovian and memoryless: it measures only the predicted distance to the goal and keeps no record of what the controller has already tried. When model mismatch, non-convex latent geometry, or multi-branch scale asymmetries prevent a plan from making progress, replanning from nearly the same state minimizes the same cost and reproduces the failed actions, trapping the active controller in a closed-loop limit cycle we call a stall. We propose Execution-Conditioned Planning (ECP), a framework that turns an\u2026",
+   "published": "2026-12-22T14:46:22+00:00",
+   "authors": [
+    "Chen Lin",
+    "Hongwei Wang",
+    "Yiyang Tu",
+    "Jiacheng Zhou",
+    "Shuangkang Fang",
+    "Bin Li"
+   ],
+   "tags": [
+    "cs.RO",
+    "cs.AI",
+    "cs.LG",
+    "arxiv",
+    "ml"
+   ],
+   "brief": {
+    "overview": "Latent world models can plan directly from image goals, yet their objective remains Markovian and memoryless: it measures only the predicted distance to the goal and keeps no record of what the controller has already tried. When model mismatch, non-convex latent geometry, or multi-branch scale asymmetries prevent a plan from making progress, replanning from nearly the same state minimizes the same cost and reproduces the failed actions, trapping the active controller in a closed-loop limit cycle we call a stall.",
+    "problem": "",
+    "prior_work": "",
+    "approach": "",
+    "results": "",
+    "next_steps": "",
+    "mode": "heuristic",
+    "notes": [
+     "short feed blurb, not a structured abstract"
+    ]
+   }
+  },
+  {
+   "uid": "9b4b6ef372403cdf",
+   "source": "arxiv-openai",
+   "org": "OpenAI",
+   "content": "paper",
+   "title": "The section conjecture for projective Fermat curves over the rational numbers",
+   "url": "https://arxiv.org/abs/2612.37200v1",
+   "summary": "We prove Grothendieck's section conjecture over $\\mathbb Q$ for the projective Fermat curves $X^n+Y^n=Z^n$ of every degree $n\\geq4$. The local section theorems of OpenAI and Mochizuki reduce the problem to recovering a rational point from the local points attached to a section. In prime degree $\\ell\\geq5$, the projective action on the $\\ell$-torsion of the Legendre family extends across the coordinate axes. We lift its composite with a section to a linear Galois representation and use modularity to show that it preserves a line. This gives a finite \u00e9tale cover to which the section lifts and\u2026",
+   "published": "2026-12-22T14:43:28+00:00",
+   "authors": [
+    "Zhong-Peng Zhou"
+   ],
+   "tags": [
+    "math.NT",
+    "arxiv",
+    "openai"
+   ],
+   "brief": {
+    "overview": "We prove Grothendieck's section conjecture over $\\mathbb Q$ for the projective Fermat curves $X^n+Y^n=Z^n$ of every degree $n\\geq4$. The local section theorems of OpenAI and Mochizuki reduce the problem to recovering a rational point from the local points attached to a section.",
+    "problem": "",
+    "prior_work": "",
+    "approach": "",
+    "results": "",
+    "next_steps": "",
+    "mode": "heuristic",
+    "notes": [
+     "short feed blurb, not a structured abstract"
+    ]
+   }
+  },
+  {
+   "uid": "0f5f4b5bf57d422f",
+   "source": "arxiv-cs-cl",
+   "org": "arXiv cs.CL",
+   "content": "paper",
+   "title": "Mi:dm K 3.0 Pro: From Intelligence to Action - Efficient AI for Korean Enterprises",
+   "url": "https://arxiv.org/abs/2612.37199v1",
+   "summary": "KT develops Mi:dm K 3.0 Pro as a foundation model for solving complex problems and carrying out practical tasks in Korean. Building on Mi:dm K 2.5 Pro, released in March 2026, we revise the model architecture, training data, training methods, and inference stack. We focus on domain-specific knowledge in Korean, reasoning on difficult problems, long-context understanding, and agentic capabilities. With a context window of up to 256K tokens and access to a range of tools, the model substantially improves on its predecessor in tasks such as document analysis, document generation, and software\u2026",
+   "published": "2026-12-22T14:43:18+00:00",
+   "authors": [
+    "AX Future Technology Institute"
+   ],
+   "tags": [
+    "cs.CL",
+    "cs.AI",
+    "arxiv",
+    "nlp"
+   ],
+   "brief": {
+    "overview": "KT develops Mi:dm K 3.0 Pro as a foundation model for solving complex problems and carrying out practical tasks in Korean. Building on Mi:dm K 2.5 Pro, released in March 2026, we revise the model architecture, training data, training methods, and inference stack.",
+    "problem": "",
+    "prior_work": "",
+    "approach": "",
+    "results": "",
+    "next_steps": "",
+    "mode": "heuristic",
+    "notes": [
+     "short feed blurb, not a structured abstract"
+    ]
+   }
+  },
+  {
+   "uid": "9c7ad69b8ab4a7db",
+   "source": "arxiv-cs-cv",
+   "org": "arXiv cs.CV",
+   "content": "paper",
+   "title": "3D-Forensics: Spectral Detection of NeRF and 3D Gaussian Splatting Synthesis",
+   "url": "https://arxiv.org/abs/2612.37198v1",
+   "summary": "Recent advances in 3D scene synthesis based on Neural Radiance Fields (NeRF) and 3D Gaussian Splatting (3DGS) raise concerns about their potential misuse in fraudulent operations, such as deepfake crimes involving photorealistic yet malicious face swapping and scene manipulation. To counter this threat, we first ask whether rendered imagery carries an intrinsic spectral characteristic that separates it from camera-captured photographs. Our analysis across various NeRF/3DGS methods reveals that rendered images exhibit broad and variable spectral discrepancies, enabling reliable\u2026",
+   "published": "2026-12-22T14:42:27+00:00",
+   "authors": [
+    "Suhyeon Ha",
+    "Woobin Im",
+    "Woo Jae Kim",
+    "Joonsung Jeon",
+    "Sooel Son",
+    "Sung-eui Yoon"
+   ],
+   "tags": [
+    "cs.CV",
+    "arxiv",
+    "vision"
+   ],
+   "brief": {
+    "overview": "Recent advances in 3D scene synthesis based on Neural Radiance Fields (NeRF) and 3D Gaussian Splatting (3DGS) raise concerns about their potential misuse in fraudulent operations, such as deepfake crimes involving photorealistic yet malicious face swapping and scene manipulation. To counter this threat, we first ask whether rendered imagery carries an intrinsic spectral characteristic that separates it from camera-captured photographs.",
+    "problem": "",
+    "prior_work": "",
+    "approach": "",
+    "results": "",
+    "next_steps": "",
+    "mode": "heuristic",
+    "notes": [
+     "short feed blurb, not a structured abstract"
+    ]
+   }
+  },
+  {
+   "uid": "2ba10fbbbbdfbf4a",
+   "source": "arxiv-cs-lg",
+   "org": "arXiv cs.LG",
+   "content": "paper",
+   "title": "HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent",
+   "url": "https://arxiv.org/abs/2612.37194v1",
+   "summary": "On long-horizon tasks, large language model (LLM) agents solve complex workflows across many turns, but high inference latency and cost motivate transferring this capability from large models to smaller models. On-policy distillation (OPD) performs well in this setting by feeding a student's context to a teacher for dense token-level supervision. OPD faces two limitations: (i) unconditional alignment with the teacher restricts exploration and copies redundant habits; and (ii) forward teacher distributions from the student's partial context can be inaccurate and propagate errors during\u2026",
+   "published": "2026-12-22T14:41:12+00:00",
+   "authors": [
+    "Yufei Chen",
+    "Yukun Zhao",
+    "Lingyong Yan",
+    "Shuaiqiang Wang",
+    "Dawei Yin",
+    "Pengjie Ren",
+    "Zhumin Chen",
+    "Maarten de Rijke",
+    "Zhaochun Ren"
+   ],
+   "tags": [
+    "cs.LG",
+    "cs.AI",
+    "arxiv",
+    "ml"
+   ],
+   "brief": {
+    "overview": "",
+    "problem": "On long-horizon tasks, large language model (LLM) agents solve complex workflows across many turns, but high inference latency and cost motivate transferring this capability from large models to smaller models.",
+    "prior_work": "",
+    "approach": "On-policy distillation (OPD) performs well in this setting by feeding a student's context to a teacher for dense token-level supervision.",
+    "results": "",
+    "next_steps": "OPD faces two limitations: (i) unconditional alignment with the teacher restricts exploration and copies redundant habits; and (ii) forward teacher distributions from the student's partial context can be inaccurate and propagate errors during\u2026",
+    "mode": "heuristic",
+    "notes": [
+     "abstract doesn't compare to prior work"
+    ]
+   }
+  },
+  {
+   "uid": "ac30ccc2e2c1501c",
+   "source": "arxiv-cs-cv",
+   "org": "arXiv cs.CV",
+   "content": "paper",
+   "title": "DriftRect: Selective Trajectory Rectification for Faithful Flow-Based Image Editing",
+   "url": "https://arxiv.org/abs/2612.37181v1",
+   "summary": "Text-guided image editing aims to follow target instructions while preserving unrelated source content. Inversion-free methods enable direct editing but may introduce unwanted changes, whereas inversion-based methods can better preserve source structure at the cost of editing flexibility. We propose DriftRect, a selective trajectory rectification framework that combines the strengths of both approaches. DriftRect retains the native source-target velocity difference as its editing drive and uses source inversion to provide auxiliary references. By comparing source and target-conditioned\u2026",
+   "published": "2026-12-22T14:37:28+00:00",
+   "authors": [
+    "Xiaotian Zheng",
+    "Zhenbo Yu",
+    "Jimin Dai",
+    "Lei Luo"
+   ],
+   "tags": [
+    "cs.CV",
+    "arxiv",
+    "vision"
+   ],
+   "brief": {
+    "overview": "",
+    "problem": "Text-guided image editing aims to follow target instructions while preserving unrelated source content.",
+    "prior_work": "Inversion-free methods enable direct editing but may introduce unwanted changes, whereas inversion-based methods can better preserve source structure at the cost of editing flexibility. DriftRect retains the native source-target velocity difference as its editing drive and uses source inversion to provide auxiliary references.",
+    "approach": "We propose DriftRect, a selective trajectory rectification framework that combines the strengths of both approaches.",
+    "results": "By comparing source and target-conditioned\u2026",
+    "next_steps": "",
+    "mode": "heuristic",
+    "notes": []
+   }
+  },
+  {
+   "uid": "bbdb9f320be579e1",
+   "source": "arxiv-cs-lg",
+   "org": "arXiv cs.LG",
+   "content": "paper",
+   "title": "Mode-Avoiding Unlearning via Negative-Order R\u00e9nyi Divergence",
+   "url": "https://arxiv.org/abs/2612.37178v1",
+   "summary": "Recent work on continual learning in Large Language Models (LLMs) shows that on-policy finetuning is implicitly biased toward the solution of minimal KL divergence from the base model, allowing reverse-KL-driven objectives to learn new knowledge while largely preserving prior capabilities. We argue that unlearning can be viewed as the inverse analogue of continual learning: rather than adding a mode while preserving the rest of the distribution, it must remove a specific forget mode while leaving the rest of the distribution untouched. Existing unlearning methods, however, typically rely on\u2026",
+   "published": "2026-12-22T14:35:47+00:00",
+   "authors": [
+    "Efstratios Zaradoukas",
+    "Yuxiao Li",
+    "Davide Gabrielli",
+    "Gjergji Kasneci"
+   ],
+   "tags": [
+    "cs.LG",
+    "arxiv",
+    "ml"
+   ],
+   "brief": {
+    "overview": "",
+    "problem": "Recent work on continual learning in Large Language Models (LLMs) shows that on-policy finetuning is implicitly biased toward the solution of minimal KL divergence from the base model, allowing reverse-KL-driven objectives to learn new knowledge while largely preserving prior capabilities.",
+    "prior_work": "Existing unlearning methods, however, typically rely on\u2026",
+    "approach": "We argue that unlearning can be viewed as the inverse analogue of continual learning: rather than adding a mode while preserving the rest of the distribution, it must remove a specific forget mode while leaving the rest of the distribution untouched.",
+    "results": "",
+    "next_steps": "",
+    "mode": "heuristic",
+    "notes": []
+   }
+  },
+  {
+   "uid": "2cbfb7391a1fbb15",
+   "source": "arxiv-cs-cv",
+   "org": "arXiv cs.CV",
+   "content": "paper",
+   "title": "Robust3R: Degradation-Robust Feed-Forward 3D Reconstruction",
+   "url": "https://arxiv.org/abs/2612.37177v1",
+   "summary": "Feed-forward 3D reconstruction models can efficiently recover camera motion and dense scene geometry, but their predictions deteriorate substantially when videos undergo unknown compound degradations. Fine-tuning on degraded data can impair performance on clean inputs, whereas restoration-based pre-processing often introduces artifacts into multi-view geometric reasoning. We present Robust3R, a framework that integrates pretrained geometric foundation models with video restoration priors to achieve resilient reconstruction while preserving clean-scene performance. Robust3R operates through\u2026",
+   "published": "2026-12-22T14:34:44+00:00",
+   "authors": [
+    "Kai Guan",
+    "Shuangkang Fang",
+    "Pengfei Wang",
+    "Wentao Zhu",
+    "Lei Zhang"
+   ],
+   "tags": [
+    "cs.CV",
+    "arxiv",
+    "vision"
+   ],
+   "brief": {
+    "overview": "",
+    "problem": "Feed-forward 3D reconstruction models can efficiently recover camera motion and dense scene geometry, but their predictions deteriorate substantially when videos undergo unknown compound degradations.",
+    "prior_work": "Fine-tuning on degraded data can impair performance on clean inputs, whereas restoration-based pre-processing often introduces artifacts into multi-view geometric reasoning.",
+    "approach": "We present Robust3R, a framework that integrates pretrained geometric foundation models with video restoration priors to achieve resilient reconstruction while preserving clean-scene performance.",
+    "results": "Robust3R operates through\u2026",
+    "next_steps": "",
+    "mode": "heuristic",
+    "notes": []
+   }
+  },
+  {
+   "uid": "f26716b154c1376a",
+   "source": "arxiv-cs-cl",
+   "org": "arXiv cs.CL",
+   "content": "paper",
+   "title": "More Than Meets the Label: An Outlet-Level Framework for Estimands, Inference and Evaluation in Source-Labeled News",
+   "url": "https://arxiv.org/abs/2612.37174v1",
+   "summary": "Misinformation research often compares groups of outlets defined by source labels by pooling their articles, often without stating whether it estimates a group's content or its typical outlet, and testing as if articles or outlets were exchangeable. We propose an outlet-level methodology: two explicit estimands and the condition under which they diverge, a model-based check of candidate tests under the observed design, and outlet-disjoint evaluation of classifiers. Across 144 simulated designs, a studentized permutation test of the typical-outlet difference holds its level unless one group\u2026",
+   "published": "2026-12-22T14:32:29+00:00",
+   "authors": [
+    "Ana-Maria Luisa Mocanu",
+    "Ciprian-Octavian Truica",
+    "Elena-Simona Apostol"
+   ],
+   "tags": [
+    "cs.CL",
+    "cs.CY",
+    "arxiv",
+    "nlp"
+   ],
+   "brief": {
+    "overview": "Misinformation research often compares groups of outlets defined by source labels by pooling their articles, often without stating whether it estimates a group's content or its typical outlet, and testing as if articles or outlets were exchangeable. We propose an outlet-level methodology: two explicit estimands and the condition under which they diverge, a model-based check of candidate tests under the observed design, and outlet-disjoint evaluation of classifiers.",
+    "problem": "",
+    "prior_work": "",
+    "approach": "",
+    "results": "",
+    "next_steps": "",
+    "mode": "heuristic",
+    "notes": [
+     "short feed blurb, not a structured abstract"
+    ]
+   }
+  },
+  {
+   "uid": "d4a5a732643080cf",
+   "source": "arxiv-cs-cl",
+   "org": "arXiv cs.CL",
+   "content": "paper",
+   "title": "KV Thickets: Task Experts from Random Prefix-Cache Perturbations",
+   "url": "https://arxiv.org/abs/2612.37173v1",
+   "summary": "Neural Thickets (NT) reveals dense populations of task experts (candidates that outperform the baseline on a given task) around model weights, but whether weight space is unique in this respect remains unknown. We therefore introduce KV Thickets, which searches the neighborhood of given key-value (KV) states by independently sampling perturbations, selecting candidates on labeled examples, and reusing them across inputs. Under a matched search protocol, KV achieves a higher mean expert density than NT (33.40% versus 21.00%), with an overall scaling trend toward denser expert populations in\u2026",
+   "published": "2026-12-22T14:32:12+00:00",
+   "authors": [
+    "Liyao Wu",
+    "Gutao Tao",
+    "Ruixuan Zhang",
+    "Daming Cao",
+    "Chonghan Liu",
+    "Jiahao Zheng",
+    "Chongyang Gao",
+    "Yiguo Qiao",
+    "Xu Yang"
+   ],
+   "tags": [
+    "cs.LG",
+    "cs.CL",
+    "arxiv",
+    "nlp"
+   ],
+   "brief": {
+    "overview": "",
+    "problem": "Neural Thickets (NT) reveals dense populations of task experts (candidates that outperform the baseline on a given task) around model weights, but whether weight space is unique in this respect remains unknown.",
+    "prior_work": "",
+    "approach": "We therefore introduce KV Thickets, which searches the neighborhood of given key-value (KV) states by independently sampling perturbations, selecting candidates on labeled examples, and reusing them across inputs.",
+    "results": "Under a matched search protocol, KV achieves a higher mean expert density than NT (33.40% versus 21.00%), with an overall scaling trend toward denser expert populations in\u2026",
+    "next_steps": "",
+    "mode": "heuristic",
+    "notes": [
+     "abstract doesn't compare to prior work"
+    ]
+   }
+  },
+  {
+   "uid": "02a48dd48fa7651e",
+   "source": "arxiv-cs-cv",
+   "org": "arXiv cs.CV",
+   "content": "paper",
+   "title": "How Many Frames Does It Take? A Multimodal Benchmark for Animal Video Re-Identification",
+   "url": "https://arxiv.org/abs/2612.37155v1",
+   "summary": "Re-identifying individual animals is essential for population monitoring and conservation. It remains challenging for species with few distinctive visual markings. In human re-identification (re-ID), video improves recognition over single images. Gait recognition also identifies people from silhouette and pose sequences alone. Animal re-ID, in contrast, still relies largely on single RGB images. In this work, we analyse two underexplored opportunities for improving animal re-ID, particularly for species without clear biometric markings. We first explore whether body shape and movement can\u2026",
+   "published": "2026-12-22T14:25:02+00:00",
+   "authors": [
+    "Jan Petermann",
+    "Jonas Leo Mueller",
+    "Julian Deyerler",
+    "Jonas S\u00fcskind",
+    "Ingrid Brehm",
+    "Ralph Simon",
+    "Melanie Clapham",
+    "Sara Beery",
+    "Bjoern Eskofier",
+    "Matthias Zuerl"
+   ],
+   "tags": [
+    "cs.CV",
+    "arxiv",
+    "vision"
+   ],
+   "brief": {
+    "overview": "",
+    "problem": "Re-identifying individual animals is essential for population monitoring and conservation. It remains challenging for species with few distinctive visual markings.",
+    "prior_work": "Animal re-ID, in contrast, still relies largely on single RGB images.",
+    "approach": "In this work, we analyse two underexplored opportunities for improving animal re-ID, particularly for species without clear biometric markings. Gait recognition also identifies people from silhouette and pose sequences alone.",
+    "results": "In human re-identification (re-ID), video improves recognition over single images. We first explore whether body shape and movement can\u2026",
+    "next_steps": "",
+    "mode": "heuristic",
+    "notes": []
    }
   }
  ]
